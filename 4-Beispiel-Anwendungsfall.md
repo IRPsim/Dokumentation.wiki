@@ -337,7 +337,7 @@ Für die einzelnen Komponenten kann hier bestimmt werden, zu welchen Kundengrupp
 <!-- TODO: Einleitung -->
 
 <p align="center">
-  <img src="img/example_case_koordination_optimierunghoheit.png.png" width="80%" />
+  <img src="img/example_case_koordination_optimierunghoheit.png" width="80%" />
   <br>
   <strong>Abbildung 19: Einstellungen für die Optimierungshoheit</strong>
 </p>
