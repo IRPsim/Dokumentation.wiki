@@ -151,7 +151,7 @@ Der Beispiel-Anwendungsfall enthält zwei Stromspeicher. Für diese müssen jwei
 <p align="center">
   <img src="img/example_case_es.png" width="80%" />
   <br>
-  <strong>Abbildung 7: Erstellung Stromspeicher</strong>
+  <strong>Abbildung 7: Erstellung von Stromspeichern</strong>
 </p>
 
 Für die Erstellung der Stromspeicher folgende Schritte ausführen:
@@ -176,7 +176,7 @@ An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, di
 <p align="center">
   <img src="img/example_case_systematik_zufluss_verbraucher_L1.png" width="80%" />
   <br>
-  <strong>Abbildung 8: Erstellung Zuflüsse für Strom-Verbrauchertechnologien</strong>
+  <strong>Abbildung 8: Erstellung der Zuflüsse für Strom-Verbrauchertechnologien</strong>
 </p>
 
 Für die Erstellung der Zuflüsse folgende Schritte ausführen:
@@ -202,7 +202,7 @@ An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, di
 <p align="center">
   <img src="img/example_case_systematik_zufluss_stromspeicher_ES2.png" width="80%" />
   <br>
-  <strong>Abbildung 10: Erstellung Zuflüsse für Stromspeicher</strong>
+  <strong>Abbildung 10: Erstellung der Zuflüsse für Stromspeicher</strong>
 </p>
 
 Für die Erstellung der Zuflüsse folgende Schritte ausführen:
@@ -217,7 +217,7 @@ In Abbildung 11 sind die fertigen Einstellungen für die Stromspeicher ES2 und E
 <p align="center">
   <img src="img/example_case_systematik_zufluss_stromspeicher_all_finished.png" width="80%" />
   <br>
-  <strong>Abbildung 10: Fertige Einstellungen der Zuflüsse für Stromspeicher</strong>
+  <strong>Abbildung 11: Fertige Einstellungen der Zuflüsse für Stromspeicher</strong>
 </p>
 
 #### Stromnetz
@@ -227,7 +227,7 @@ An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, di
 <p align="center">
   <img src="img/example_case_systematik_zufluss_stromnetz.png" width="80%" />
   <br>
-  <strong>Abbildung 10: Erstellung Zuflüsse für Stromnetz</strong>
+  <strong>Abbildung 12: Erstellung der Zuflüsse für Stromnetz</strong>
 </p>
 
 Für die Erstellung der Zuflüsse folgende Schritte ausführen:
@@ -236,3 +236,90 @@ Für die Erstellung der Zuflüsse folgende Schritte ausführen:
 2. Energieverbindung von Stromspeicher zu Prosumstorer für alle Stromspeicher auf Ja setzen (ES2, ES3)
 4. Energieverbindung von PV-Anlage zu Prosumstorer für alle PV-Anlagen auf Ja setzen (PV1, PV2, PV3)
 5. Energieverbindung von Strommarkt zu Prosumstorer auf ja setzen
+
+### Abflüsse
+
+Abflüsse bestimmen, zu welchen anderen Komponenten Strom von der aktuell ausgewählten Komponente abfließt.
+
+#### Stromspeicher
+
+Hier kann eingestellt werden, welche Stromspeicher Strom zu Strom-Verbrauchertechnologien oder dem Stromnetz abgeben.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_stromspeicher_ES2.png" width="80%" />
+  <br>
+  <strong>Abbildung 13: Erstellung der Abflüsse für Stromspeicher</strong>
+</p>
+
+Für die Erstellung der Abflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromspeicher aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Abfluss -> Stromspeicher)
+2. Einen Reiter auswahlen (z.B. ES2)
+3. Energieverbindung von Stromspeicher zu Prosumstorer (EGrid) auf Ja setzen
+4. Energieverbindung von Stromspeicher zu Prosumstorer (L2, L3) auf Ja setzen (ES2 -> L2, ES3 -> L3)
+
+In Abbildung 14 sind die fertigen Einstellungen für die Stromspeicher ES2 und ES3 zu sehen.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_stromspeicher_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 14: Fertige Einstellungen der Abflüsse für Stromspeicher</strong>
+</p>
+
+#### PV-Anlage
+
+An dieser Stelle kann eingestellt werden, welche PV-Anlagen Strom zu Strom-Verbrauchertechnologien, Stromspeichern oder dem Stromnetz abgeben.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_pv_PV1.png" width="80%" />
+  <br>
+  <strong>Abbildung 15: Erstellung der Abflüsse für PV-Anlagen</strong>
+</p>
+
+Für die Erstellung der Abflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromspeicher aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Abfluss -> PV-Anlage)
+2. Einen Reiter auswahlen (z.B. PV1)
+3. Energieverbindung von Stromspeicher zu Prosumstorer (ES2, ES3) auf Ja setzen (PV2 -> ES2, PV3 -> ES3)
+4. Energieverbindung von Stromspeicher zu Prosumstorer (L1, L2, L3) auf Ja setzen (PV1 -> L1, PV2 -> L2, PV3 -> L3)
+5. Energieverbindung von Stromspeicher zu Prosumstorer (EGrid) auf Ja setzen
+
+In Abbildung 16 sind die fertigen Einstellungen für die PV-Anlagen PV1, PV2 und PV3 zu sehen.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_pv_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 15: Fertige Einstellungen der Abflüsse für PV-Anlagen</strong>
+</p>
+
+#### Stromnetz
+
+An dieser Stelle kann eingestellt werden, an welche Strom-Verbrauchertechnologien und Stromspeicher Strom aus dem abgeben werden kann.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_stromnetz.png width="80%" />
+  <br>
+  <strong>Abbildung 16: Erstellung der Abflüsse für das Stromnetz</strong>
+</p>
+
+Für die Erstellung der Abflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromnetz aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Abfluss -> Stromnetz)
+2. Energieverbindung von Stromspeicher zu Prosumstorer (ES2, ES3) auf Ja setzen
+4. Energieverbindung von Stromspeicher zu Prosumstorer (L1, L2, L3) auf Ja setzen
+5. Energieverbindung von Stromspeicher zu Prosumstorer (EMarket) auf Ja setzen
+
+#### Strommarkt
+
+An dieser Stelle kann eingestellt werden, ob Strom vom Strommarkt an das Stromnetz abgegeben werden kann.
+
+<p align="center">
+  <img src="img/example_case_systematik_abfluss_strommarkt.png" width="80%" />
+  <br>
+  <strong>Abbildung 16: Erstellung Abflüsse für den Strommarkt</strong>
+</p>
+
+Für die Erstellung der Abflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromnetz aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Abfluss -> Strommarkt)
+2. Energieverbindung von Stromspeicher zu Prosumstorer (EGrid) auf Ja setzen
