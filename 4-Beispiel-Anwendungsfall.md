@@ -2,10 +2,11 @@
 
 <!-- TODO: Einleitung -->
 
-<figure style="display: flex; flex-direction: column; align-items: center;">
-  <img src="img/example_case_overview.png" style="background-color: white; border: 1px solid black; padding: 15px;">
-  <figcaption><strong>Abbildung 1: Komponenten des Beispiel-Anwendungsfalls</strong></figcaption>
-</figure>
+<p align="center">
+ <img src="img/example_case_overview.png" width="80%" />
+  <br>
+  <strong>Abbildung 1: Komponenten des Beispiel-Anwendungsfalls</strong>
+</p>
 
 | Komponenten   | Funktion                         | Beschreibung                                                                                                                      |
 |---------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -15,4 +16,5 @@
 | ES2, ES3      | Verschiedene Stromspeicher       | Stromspeicher können Energie zwischenspeichern und wieder abgeben.                                                                |
 | EGrid         | Energienetz                      | In das Energienetz kann Strom eingespeist oder aus ihm entnommen werden.                                                          |
 | EMarket       | Energiemarkt                     | Der Energiemarkt bestimmt den Strompreis. Falls nicht genug Strom erzeugt werden kann, muss hier Strom zugekauft werden.          |
-<figcaption style="text-align: center;"><strong>Tabelle 1: Beschreibung der Komponenten des Beispiel-Anwendungsfalls</strong></figcaption>
+
+**Tabelle 1: Beschreibung der Komponenten des Beispiel-Anwendungsfalls**
