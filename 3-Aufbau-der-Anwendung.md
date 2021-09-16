@@ -94,7 +94,7 @@ Im Dropdown-Eingabefeld ist die Auswahl der Einträge bereits festgelegt. Durch 
 In das Zahlwert-Eingabefeld können ganze Zahlen oder Dezimalzahlen eingeben werden. Dies ist anhängig von dem jeweiligen Eingabefeld. Eventuell vorhanden Einheiten (z.B. MWh/a) werden nach der Eingabe automatisch hinzugefügt. Die Eingabe erfolgt analog zur Eingabe in ein Text-Eingabefeld.
 
 <p align="center">
-  <img src="img/text_input_example.png"" width="50%" />
+  <img src="img/number_field.png"" width="20%" />
   <br>
   <strong>Abbildung 8: Zahlenwert-Eingabefeld</strong>
 </p>
