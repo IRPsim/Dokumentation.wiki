@@ -1,5 +1,3 @@
-# Beispiel-Anwendungsfall
-
 <!-- TODO: Einleitung -->
 
 <p align="center">
@@ -7,6 +5,8 @@
   <br>
   <strong>Abbildung 1: Komponenten des Beispiel-Anwendungsfalls</strong>
 </p>
+
+<center>
 
 | Komponenten   | Funktion                         | Beschreibung                                                                                                                      |
 |---------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -17,4 +17,28 @@
 | EGrid         | Energienetz                      | In das Energienetz kann Strom eingespeist oder aus ihm entnommen werden.                                                          |
 | EMarket       | Energiemarkt                     | Der Energiemarkt bestimmt den Strompreis. Falls nicht genug Strom erzeugt werden kann, muss hier Strom zugekauft werden.          |
 
-**Tabelle 1: Beschreibung der Komponenten des Beispiel-Anwendungsfalls**
+<strong>Tabelle 1: Beschreibung der Komponenten des Beispiel-Anwendungsfalls</strong>
+</center>
+
+## Prognoseszenario erstellen
+
+<p align="center">
+ <img src="img/example_case_prognoseszenario_erstellen.png" width="80%" />
+  <br>
+  <strong>Abbildung 2: Prognoseszenario erstellen</strong>
+</p>
+
+Zur Erstellung eines Prognoseszenarios folgende Schritte ausführen:
+
+1. Prognoseszenarien im Auswahlmenü auswählen
+2. Im Eingabefeld Jahr "2021" als Jahr eingeben
+3. Im Eingabefeld Name "Beispiel-Anwendungsfall" eingeben
+5. Mittels des Hinzufügen-Buttons das Prognoseszenario zur Liste hinzufügen
+
+Nun ist der in Abbildung 3 dargestellte Eintrag Liste hinzugefügt worden.
+
+<p align="center">
+ <img src="img/example_case_prognoseszenario_erstellen_finished_entry.png" width="80%" />
+  <br>
+  <strong>Abbildung 3: Erstelltes Prognoseszenario</strong>
+</p>
