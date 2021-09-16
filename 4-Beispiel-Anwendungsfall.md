@@ -289,7 +289,7 @@ In Abbildung 16 sind die fertigen Einstellungen für die PV-Anlagen PV1, PV2 und
 <p align="center">
   <img src="img/example_case_systematik_abfluss_pv_finished.png" width="80%" />
   <br>
-  <strong>Abbildung 15: Fertige Einstellungen der Abflüsse für PV-Anlagen</strong>
+  <strong>Abbildung 16: Fertige Einstellungen der Abflüsse für PV-Anlagen</strong>
 </p>
 
 #### Stromnetz
@@ -297,9 +297,9 @@ In Abbildung 16 sind die fertigen Einstellungen für die PV-Anlagen PV1, PV2 und
 An dieser Stelle kann eingestellt werden, an welche Strom-Verbrauchertechnologien und Stromspeicher Strom aus dem abgeben werden kann.
 
 <p align="center">
-  <img src="img/example_case_systematik_abfluss_stromnetz.png width="80%" />
+  <img src="img/example_case_systematik_abfluss_stromnetz.png" width="80%" />
   <br>
-  <strong>Abbildung 16: Erstellung der Abflüsse für das Stromnetz</strong>
+  <strong>Abbildung 17: Erstellung der Abflüsse für das Stromnetz</strong>
 </p>
 
 Für die Erstellung der Abflüsse folgende Schritte ausführen:
@@ -316,10 +316,137 @@ An dieser Stelle kann eingestellt werden, ob Strom vom Strommarkt an das Stromne
 <p align="center">
   <img src="img/example_case_systematik_abfluss_strommarkt.png" width="80%" />
   <br>
-  <strong>Abbildung 16: Erstellung Abflüsse für den Strommarkt</strong>
+  <strong>Abbildung 18: Erstellung Abflüsse für den Strommarkt</strong>
 </p>
 
 Für die Erstellung der Abflüsse folgende Schritte ausführen:
 
 1. Menüpunkt Stromnetz aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Abfluss -> Strommarkt)
 2. Energieverbindung von Stromspeicher zu Prosumstorer (EGrid) auf Ja setzen
+
+## Auswahl Koordination
+
+Im Punkt Koordination können die Betreiber- und Besitzerzugehörigkeiten der Optimierung festgelegt werden.
+
+### Prosumerzugehörigkeit
+
+Für die einzelnen Komponenten kann hier bestimmt werden, zu welchen Kundengruppen diese gehören. Man unterscheidet zwischen Optimierungshoheit und Bilanzierungshoheit.
+
+#### Optimierungshoheit
+
+<!-- TODO: Einleitung -->
+
+<p align="center">
+  <img src="img/example_case_koordination_optimierunghoheit.png.png" width="80%" />
+  <br>
+  <strong>Abbildung 19: Einstellungen für die Optimierungshoheit</strong>
+</p>
+
+Für die Einstellungen folgende Schritte ausführen:
+
+1. Menüpunkt Optimierungshoheit aus der Baumansicht auswählen (Initiales Jahr -> Koordination -> Prosumerzugehörigkeit -> Optimierungshoheit)
+2. Einen Reiter auswahlen (z.B. P1)
+3. Optimierungshoheit Stromspeicher (ES2, ES3) auf Ja setzen (P2 -> ES2, P3 -> ES3)
+4. Optimierungshoheit PV-Anlage (PV1, PV2, PV3) auf Ja setzen (P1 -> PV1, P2 -> PV2, P3 -> PV3)
+5. Optimierungshoheit Elektrische Lastgänge (L1, L2, L3) auf Ja setzen (P1 -> L1, P2 -> L2, P3 -> L3)
+
+In Abbildung 20 sind die fertigen Einstellungen für die Optimierungshoheit zu sehen.
+
+<p align="center">
+  <img src="img/example_case_koordination_optimierunghoheit_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 20: Fertige Einstellungen für die Optimierungshoheit</strong>
+</p>
+
+#### Bilanzierungshoheit
+
+<!-- TODO: Einleitung -->
+
+<p align="center">
+  <img src="img/example_case_koordination_bilanzierungshoheit.png" width="80%" />
+  <br>
+  <strong>Abbildung 21: Einstellungen für die Bilanzierungshoheit</strong>
+</p>
+
+Für die Einstellungen folgende Schritte ausführen:
+
+1. Menüpunkt Bilanzierungshoheit aus der Baumansicht auswählen (Initiales Jahr -> Koordination -> Prosumerzugehörigkeit -> Optimierungshoheit)
+2. Einen Reiter auswahlen (z.B. P1)
+3. Bilanzierungshoheit Elektrische Lastgänge (L1, L2, L3) auf Ja setzen (P1 -> L1, P2 -> L2, P3 -> L3)
+4. Bilanzierungshoheit Stromspeicher (ES2, ES3) auf Ja setzen (P2 -> ES2, P3 -> ES3)
+5. Bilanzierungshoheit PV-Anlage (PV1, PV2, PV3) auf Ja setzen (P1 -> PV1, P2 -> PV2, P3 -> PV3)
+
+In Abbildung 22 sind die fertigen Einstellungen für die Bilanzierungshoheit zu sehen.
+
+<p align="center">
+  <img src="img/example_case_koordination_bilanzierungshoheit_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 22: Fertige Einstellungen für die Bilanzierungshoheit</strong>
+</p>
+
+## Auswahl Strommarkt
+
+Hier können Sie die Marktpreise und Marktrestriktionen des Strommarktes festlegen.
+
+<p align="center">
+  <img src="img/example_case_maerkte_strommarkt.png" width="80%" />
+  <br>
+  <strong>Abbildung 23: Einstellungen Strommarkt</strong>
+</p>
+
+Für den Strommarkt folgende Schritte ausführen:
+
+1. Menüpunkt Strommarkt aus der Baumansicht auswählen (Initiales Jahr -> Märkte -> Strommarkt)
+2. Laden einer Zeitreihe für den Marktpreis Strom
+3. Setzen des Marktpreises Strom auf Euro (EUR)
+
+## Auswahl Politik
+
+Hier können landesspezifische Abgaben festlegt werden.
+
+<p align="center">
+  <img src="img/example_case_politik.png" width="80%" />
+  <br>
+  <strong>Abbildung 24: Einstellungen für Politik</strong>
+</p>
+
+Für Politik folgende Schritte ausführen:
+
+1. Menüpunkt Politik aus der Baumansicht auswählen (Initiales Jahr -> Politik)
+2. Mehrwertsteuer auf 0.19 setzen
+3. Förderabgabe auf 0.09 setzen
+
+## Auswahl Umwelt
+
+In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form von Zeitreihen für die Sonneneinstrahlung, die Außentemperatur hinterlegt.
+
+### Globalstrahlung
+
+Hier kann die regionsbezogene Globalstrahlung festlegt werden.
+
+<p align="center">
+  <img src="img/example_case_globalstrahlung.png" width="80%" />
+  <br>
+  <strong>Abbildung 25: Einstellungen für die Globalstrahlung</strong>
+</p>
+
+Für die Globalstrahlung folgende Schritte ausführen:
+
+1. Menüpunkt Globalstrahlung aus der Baumansicht auswählen (Initiales Jahr -> Umwelt -> Globalstrahlung)
+2. Laden einer Zeitreihe für die Globalstrahlung
+
+### Außentemperatur
+
+Hier kann die regionsbezogene Außentemperatur festlegt werden.
+
+<p align="center">
+  <img src="img/example_case_aussentemperatur.png" width="80%" />
+  <br>
+  <strong>Abbildung 25: Einstellungen für die Außentemperatur</strong>
+</p>
+
+Für die Außentemperatur folgende Schritte ausführen:
+
+1. Menüpunkt Außentemperatur aus der Baumansicht auswählen (Initiales Jahr -> Umwelt -> Außentemperatur)
+2. Laden einer Zeitreihe für die Außentemperatur
+3. Messhöhe Außentemperatur auf 10m setzen
