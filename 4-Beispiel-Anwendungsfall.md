@@ -66,5 +66,23 @@ Nun ist der in Abbildung 5 dargestellte Eintrag am Ende der Liste hinzugefügt w
 <p align="center">
  <img src="img/example_case_szenario_erstellen_finished_entry.png" />
   <br>
-  <strong>Abbildung 4: Erstellung Szenario zur Optimierung</strong>
+  <strong>Abbildung 4: Erstelltes Szenario zur Optimierung</strong>
 </p>
+
+## Auswahl initiales Jahr und Prognoseszenario
+
+Für das Beispiel muss das Jahr 2021 gesetzt und das Prognoseszenario "Beispiel-Anwendungsfall" ausgewählt werden.
+
+<p align="center">
+ <img src="img/example_case_initial_year.png" width="80%" />
+  <br>
+  <strong>Abbildung 4: Auswahl initiales Jahr und Prognoseszenario</strong>
+</p>
+
+Für die Auswahl folgende Schritte ausführen:
+
+1. Menüpunkt Initiales Jahr aus der Baumansicht auswählen
+2. Die Option Stützjahr auswahlen und das Jahr 2021 eingeben
+3. Bei der Option Vorauswahl Prognoseszenario, das Szenario "Beispiel-Anwendungsfall" ausgewählen
+
+Die restlichen Einstellungen unverändert lassen.
