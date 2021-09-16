@@ -86,3 +86,21 @@ Für die Auswahl folgende Schritte ausführen:
 3. Bei der Option Vorauswahl Prognoseszenario, das Szenario "Beispiel-Anwendungsfall" ausgewählen
 
 Die restlichen Einstellungen unverändert lassen.
+
+## Auswahl Prosumer
+
+Das Beispiel enthält drei verschiedene Kundengruppen. Diese müssen zuerst angelegt und danach mit einem eindeutigen Bezeichner versehen werden.
+
+<p align="center">
+ <img src="img/example_case_prosumer.png" width="80%" />
+  <br>
+  <strong>Abbildung 5: Erstellung von Kundengruppen</strong>
+</p>
+
+Für die Erstellung von Kundengruppen folgende Schritte ausführen:
+
+1. Menüpunkt Prosumer aus der Baumansicht auswählen (Initiales Jahr -> Prosumer)
+2. Mittels des <img src="img/tabs_plus_button.png" style="height: 15px;"> Symbols insgesamt drei Reiter erstellen
+3. Für jeden Reiter den Bezeichner anpassen (P1, P2 und P3)
+
+Die restlichen Einstellungen unverändert lassen.
