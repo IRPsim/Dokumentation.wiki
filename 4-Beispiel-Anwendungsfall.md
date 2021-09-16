@@ -442,7 +442,7 @@ Hier kann die regionsbezogene Außentemperatur festlegt werden.
 <p align="center">
   <img src="img/example_case_aussentemperatur.png" width="80%" />
   <br>
-  <strong>Abbildung 25: Einstellungen für die Außentemperatur</strong>
+  <strong>Abbildung 26: Einstellungen für die Außentemperatur</strong>
 </p>
 
 Für die Außentemperatur folgende Schritte ausführen:
@@ -450,3 +450,96 @@ Für die Außentemperatur folgende Schritte ausführen:
 1. Menüpunkt Außentemperatur aus der Baumansicht auswählen (Initiales Jahr -> Umwelt -> Außentemperatur)
 2. Laden einer Zeitreihe für die Außentemperatur
 3. Messhöhe Außentemperatur auf 10m setzen
+
+## Systemübersicht überprüfen
+
+Sind alle Einstellung abgeschlossen, kann in der Systemübersicht das Energiesystem überprüft werden.
+
+<p align="center">
+  <img src="img/example_case_finale_system_uebersicht.png" width="80%" />
+  <br>
+  <strong>Abbildung 27: Übersicht des fertig konfigurierten Systems</strong>
+</p>
+
+Folgende Schritte ausführen:
+
+1. Menüpunkt Außentemperatur aus der Baumansicht Systemübersicht (Initiales Jahr -> Systemübersicht)
+2. Überprüfen des Energiesystems in der Systemübersicht
+
+## Szenario speichern
+
+Sind alle Einstellungen fertig gestellt worden und ist das Energiesystem korrekt, kann das Szenario nun gespeichert werden, damit die Einstellungen nicht verloren gehen.
+
+<p align="center">
+  <img src="img/example_case_save_szenario.png" width="80%" />
+  <br>
+  <strong>Abbildung 28: Speichern des Szenarios</strong>
+</p>
+
+Zum Speichern folgende Schritte ausführen:
+
+1. Szenarioverwaltung im Seitenmenü auswählen
+2. Speichern-Icon drücken
+
+## Optimierungslauf starten
+
+Sind alle Einstellungen vorgenommen worden, dann kann der Optimierungslauf in der Jobsteuerung gestartet werden, welche über das Seitenmenu geöffnet werden kann.
+
+<p align="center">
+  <img src="img/example_case_jobsteuerung.png" width="80%" />
+  <br>
+  <strong>Abbildung 29: Optimierungslauf starten</strong>
+</p>
+
+Um Starten des Optimierungslaufs folgende Schritte ausführen:
+
+1. Jobsteuerung im Seitenmenü auswählen
+2. Eingabe einer kurzen Beschreibung im Eingabefeld Geschäftsmodellbeschreibung
+3. Eingabe einer Ausprägung im Eingabefeld Ausprägung
+4. Eingabe eines Parameteraugenmerks im Eigabefeld Parameteraugenmerk
+5. Eingabe eines Benutzernamens im Eingabefeld Benutzer
+6. Starten des Jobs mittels des Buttons Job starten
+
+## Fortschritt des Optimierungslaufs
+
+Während der Optimierung muss die Anwendung nicht ausgeführt werden. Der Fortschritt kann aber jederzeit eingesehen werden. Das wird zum einen in der Jobverwaltung angezeigt. Dazu wählt man den aktuellen Job aus und kann über die Forschrittsanzeige sehen, zu wieviel Prozent die Optimierung abgeschlossen ist.
+
+<p align="center">
+  <img src="img/example_case_fortschritt_jobverwaltung.png" width="80%" />
+  <br>
+  <strong>Abbildung 30: Fortschritt des Optimierungslaufs in der Jobverwaltung</strong>
+</p>
+
+Über den Button "Zwischenergebnisse laden" können die Daten des aktuellen Optimierungslaufs wieder in die Oberfläche geladen werden. Dadurch ist es möglich in der Jobsteuerung genauere Angaben zum Forschritt des Optimierungslaufs einzusehen. Dazu gibt es dort ebenfalls eine Prozentanzeige mit Forschrittsbalken, sowie die verstrichene und die geschätzte verbleibende Zeit bis zu Beendigung des Optimierungslaufs.
+
+<p align="center">
+  <img src="img/example_case_fortschritt_jobsteuerung.png" width="80%" />
+  <br>
+  <strong>Abbildung 31: Fortschritt des Optimierungslaufs in der Jobsteuerung</strong>
+</p>
+
+## Ergebnisse des Optimierungslaufs
+
+Ist der Optimierungslaufs abgeschlossen, dann wird er in der Jobverwaltung mit grünem Hintergrund dargestellt. Die Forschrittsanzeige steht bei 100% und der Status zeigt nun FINISHED an. Ist der Optimierungslauf derzeit nicht in der Oberfläche geladen, so kann dies über den "Ergebnisse anzeigen" Button getan werden.
+
+<p align="center">
+  <img src="img/example_case_fortschritt_jobverwaltung_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 32: Beendeter Optimierungslauf in der Jobverwaltung</strong>
+</p>
+
+Ist der Optimierungslauf in der Oberfläche geladen, so können in der Jobsteuerungen verschiedene Dokumente zu diesem Lauf heruntergeladen werden.
+
+<p align="center">
+  <img src="img/example_case_fortschritt_jobsteuerung_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 32: Beendeter Optimierungslauf in der Jobsteuerung</strong>
+</p>
+
+Um die Ergebnisse des Optimierungslauf anzusehen, muss die Optimierungslauf, falls nicht schon getan, mittels des "Ergebnisse anzeigen" Buttons in der Jobverwaltung in die Oberfläche geladen werden. In de Übersicht für IRPopt ist nun ein weiterer Reiter "Ergebniss IRPopt" eingeblendet worden. Durch Auswahl des Reiters werden die Ergebnsse eingeblendet.
+
+<p align="center">
+  <img src="img/example_case_results_overview.png" width="80%" />
+  <br>
+  <strong>Abbildung 33: Ansicht Ergebnisse</strong>
+</p>
