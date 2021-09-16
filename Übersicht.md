@@ -1,0 +1,1 @@
+Dieses Handbuch dient als Anleitung zur Benutzung der IRPsim-Infrastruktur zur Erstellung von energiewirtschaftlichen Simulationen. Im Handbuch werden die Bedienung der Software und der Ablauf der Datenerfassung erläutert.
