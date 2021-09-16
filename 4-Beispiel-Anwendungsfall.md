@@ -38,7 +38,33 @@ Zur Erstellung eines Prognoseszenarios folgende Schritte ausführen:
 Nun ist der in Abbildung 3 dargestellte Eintrag Liste hinzugefügt worden.
 
 <p align="center">
- <img src="img/example_case_prognoseszenario_erstellen_finished_entry.png" width="80%" />
+ <img src="img/example_case_prognoseszenario_erstellen_finished_entry.png" />
   <br>
   <strong>Abbildung 3: Erstelltes Prognoseszenario</strong>
+</p>
+
+## Szenario zur Optimierung erstellen
+
+Um alle Einstellungen am Szenario speichern zu können, muss über die Szenarioverwaltung ein Szenario erstellt werden.
+
+<p align="center">
+ <img src="img/example_case_szenario_erstellen.png" width="80%" />
+  <br>
+  <strong>Abbildung 4: Erstellung Szenario zur Optimierung</strong>
+</p>
+
+Zur Erstellung eines Szenarios in der Szenarioverwaltung folgende Schritte ausführen:
+
+1. Szenarioverwaltung im Seitenmenü auswählen
+2. Im Eingabefeld Szenarioname "Beispiel-Szenario" eingeben
+3. Im Eingabefeld Ersteller einen Benutzernamen eingeben
+4. Im Eingabefeld Beschreibung eine kurze Beschreibung des Szenarios eingeben
+5. Mittels des Hinzufügen-Buttons das Szenario zur Liste hinzufügen
+
+Nun ist der in Abbildung 5 dargestellte Eintrag am Ende der Liste hinzugefügt worden.
+
+<p align="center">
+ <img src="img/example_case_szenario_erstellen_finished_entry.png" />
+  <br>
+  <strong>Abbildung 4: Erstellung Szenario zur Optimierung</strong>
 </p>
