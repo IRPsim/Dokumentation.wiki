@@ -1,7 +1,7 @@
 <!-- TODO: Einleitung -->
 
 <p align="center">
- <img src="img/example_case_overview.png" width="80%" />
+  <img src="img/example_case_overview.png" width="80%" />
   <br>
   <strong>Abbildung 1: Komponenten des Beispiel-Anwendungsfalls</strong>
 </p>
@@ -23,7 +23,7 @@
 ## Prognoseszenario erstellen
 
 <p align="center">
- <img src="img/example_case_prognoseszenario_erstellen.png" width="80%" />
+  <img src="img/example_case_prognoseszenario_erstellen.png" width="80%" />
   <br>
   <strong>Abbildung 2: Prognoseszenario erstellen</strong>
 </p>
@@ -38,7 +38,7 @@ Zur Erstellung eines Prognoseszenarios folgende Schritte ausführen:
 Nun ist der in Abbildung 3 dargestellte Eintrag Liste hinzugefügt worden.
 
 <p align="center">
- <img src="img/example_case_prognoseszenario_erstellen_finished_entry.png" />
+  <img src="img/example_case_prognoseszenario_erstellen_finished_entry.png" />
   <br>
   <strong>Abbildung 3: Erstelltes Prognoseszenario</strong>
 </p>
@@ -48,7 +48,7 @@ Nun ist der in Abbildung 3 dargestellte Eintrag Liste hinzugefügt worden.
 Um alle Einstellungen am Szenario speichern zu können, muss über die Szenarioverwaltung ein Szenario erstellt werden.
 
 <p align="center">
- <img src="img/example_case_szenario_erstellen.png" width="80%" />
+  <img src="img/example_case_szenario_erstellen.png" width="80%" />
   <br>
   <strong>Abbildung 4: Erstellung Szenario zur Optimierung</strong>
 </p>
@@ -64,7 +64,7 @@ Zur Erstellung eines Szenarios in der Szenarioverwaltung folgende Schritte ausf�
 Nun ist der in Abbildung 5 dargestellte Eintrag am Ende der Liste hinzugefügt worden.
 
 <p align="center">
- <img src="img/example_case_szenario_erstellen_finished_entry.png" />
+  <img src="img/example_case_szenario_erstellen_finished_entry.png" />
   <br>
   <strong>Abbildung 4: Erstelltes Szenario zur Optimierung</strong>
 </p>
@@ -74,7 +74,7 @@ Nun ist der in Abbildung 5 dargestellte Eintrag am Ende der Liste hinzugefügt w
 Für das Beispiel muss das Jahr 2021 gesetzt und das Prognoseszenario "Beispiel-Anwendungsfall" ausgewählt werden.
 
 <p align="center">
- <img src="img/example_case_initial_year.png" width="80%" />
+  <img src="img/example_case_initial_year.png" width="80%" />
   <br>
   <strong>Abbildung 4: Auswahl initiales Jahr und Prognoseszenario</strong>
 </p>
@@ -92,7 +92,7 @@ Die restlichen Einstellungen unverändert lassen.
 Das Beispiel enthält drei verschiedene Kundengruppen. Diese müssen zuerst angelegt und danach mit einem eindeutigen Bezeichner versehen werden.
 
 <p align="center">
- <img src="img/example_case_prosumer.png" width="80%" />
+  <img src="img/example_case_prosumer.png" width="80%" />
   <br>
   <strong>Abbildung 5: Erstellung von Kundengruppen</strong>
 </p>
@@ -100,7 +100,139 @@ Das Beispiel enthält drei verschiedene Kundengruppen. Diese müssen zuerst ange
 Für die Erstellung von Kundengruppen folgende Schritte ausführen:
 
 1. Menüpunkt Prosumer aus der Baumansicht auswählen (Initiales Jahr -> Prosumer)
-2. Mittels des <img src="img/tabs_plus_button.png" style="height: 15px;"> Symbols insgesamt drei Reiter erstellen
+2. Mittels des <img src="img/tabs_plus_button.png" width="15px"> Symbols insgesamt drei Reiter erstellen
 3. Für jeden Reiter den Bezeichner anpassen (P1, P2 und P3)
 
 Die restlichen Einstellungen unverändert lassen.
+
+## Auswahl Elektrische Lasten
+
+Das Beispiel enthält drei verschiedene elektrische Lasten. Diese müssen zuerst angelegt und danach mit einem eindeutigen Bezeichner versehen werden. Es muss angegeben werden, dass sie im Modell verwendet werden. Außerdem muss für jede Last ein Zeitreihe für das Elektrische Lastprofil geladen werden.
+
+<p align="center">
+  <img src="img/example_case_lasten.png" width="80%" />
+  <br>
+  <strong>Abbildung 6: Erstellung von elektrischen Lasten</strong>
+</p>
+
+Für die Erstellung von elektrischen Lasten folgende Schritte ausführen:
+
+1. Menüpunkt Elektrische Lasten aus der Baumansicht auswählen (Initiales Jahr -> Komponenten -> Verbrauchertechnologien -> Strom-Verbrauchertechnologie -> Elektrische Lasten)
+2. Mittels des <img src="img/tabs_plus_button.png" width="15px"> Symbols insgesamt drei Reiter erstellen
+3. Für jeden Reiter den Bezeichner anpassen (L1, L2 und L3)
+4. Verwendung im Modell für alle drei Lasten auf Ja stellen
+5. Für jede Last eine Zeitreihe für das Elektrische Lastprofil laden
+
+Die restlichen Einstellungen unverändert lassen.
+
+<!-- TODO: Zeitreihe laden zeigen -->
+
+## Erstellung PV-Anlagen
+
+Für das Beispiel müssen drei PV-Anlagen angelegt und danach mit einem eindeutigen Bezeichner versehen werden. Außerdem muss angegeben werden, dass sie im Modell verwendet werden.
+
+<p align="center">
+  <img src="img/example_case_pv.png" width="80%" />
+  <br>
+  <strong>Abbildung 6: Erstellung von PV-Anlagen</strong>
+</p>
+
+Für die Erstellung von PV-Anlagen folgende Schritte ausführen:
+
+1. Menüpunkt PV-Anlagen aus der Baumansicht auswählen (Initiales Jahr -> Komponenten -> Kleinerzeugungstechnologien -> PV-Anlage)
+2. Mittels des <img src="img/tabs_plus_button.png" width="15px"> Symbols insgesamt drei Reiter erstellen
+3. Für jeden Reiter den Bezeichner anpassen (PV1, PV2 und PV3)
+4. Verwendung im Modell für alle drei PV-Anlagen auf Ja stellen
+
+## Erstellung Stromspeicher
+
+Der Beispiel-Anwendungsfall enthält zwei Stromspeicher. Für diese müssen jweils ein Bezeichner ausgewählt und es muss angegeben werden, dass sie im Modell verwendet werden.
+
+<p align="center">
+  <img src="img/example_case_es.png" width="80%" />
+  <br>
+  <strong>Abbildung 7: Erstellung Stromspeicher</strong>
+</p>
+
+Für die Erstellung der Stromspeicher folgende Schritte ausführen:
+
+1. Menüpunkt Stromspeicher aus der Baumansicht auswählen (Initiales Jahr -> Komponenten -> Speichertechnologien -> Stromspeicher)
+2. Mittels des <img src="img/tabs_plus_button.png" width="15px"> Symbols insgesamt drei Reiter erstellen
+3. Für jeden Reiter den Bezeichner anpassen (ES2 und ES3)
+4. Verwendung im Modell für alle Stromspeicher auf Ja stellen
+
+## Auswahl Systematik
+
+Im Menüpunkt Systematik kann bestimmt werden, wie die einzelnen Komponenten verbunden sind. Dazu können Zu- und Abflüsse von Strom von einzelnen Komponenten zu anderen Komponenten bestimmt werden.
+
+### Zuflüsse
+
+Zuflüsse bestimmen, von welchen anderen Komponenten Strom zur aktuell ausgewählten Komponente zufließt.
+
+#### Strom-Verbrauchertechnologie
+
+An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, die eine Energieverbindung mit der aktuell ausgewählten Strom-Verbrauchertechnologie haben sollen. Es kann ebenfalls ausgewählt werden, ob eine Energieverbindung vom Stromnetz vorhanden ist.
+
+<p align="center">
+  <img src="img/example_case_systematik_zufluss_verbraucher_L1.png" width="80%" />
+  <br>
+  <strong>Abbildung 8: Erstellung Zuflüsse für Strom-Verbrauchertechnologien</strong>
+</p>
+
+Für die Erstellung der Zuflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Strom-Verbrauchertechnologie aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Zufluss -> Strom-Verbrauchertechnologie)
+2. Einen Reiter auswahlen (z.B. L1)
+3. Energieverbindung von Stromspeicher zu Prosumstorer entsprechend auf Ja setzen (L2 -> ES2, L3 -> ES3)
+4. Energieverbindung von PV-Anlage zu Prosumstorer entsprechend auf Ja setzen (L1 -> PV1, L2 -> PV2, L3 -> PV3)
+5. Energieverbindung von Stromnetz zu Prosumstorer auf ja setzen
+
+In Abbildung 9 sind die fertigen Einstellungen für die Lasten L1, L2 und L3 zu sehen.
+
+<p align="center">
+  <img src="img/example_case_systematik_zufluss_verbraucher_all_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 9: Fertige Einstellungen der Zuflüsse für Strom-Verbrauchertechnologien</strong>
+</p>
+
+#### Stromspeicher
+
+An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, die eine Energieverbindung mit dem aktuell ausgewählten Stromspeicher haben sollen. Es kann ebenfalls ausgewählt werden, ob eine Energieverbindung vom Stromnetz vorhanden ist.
+
+<p align="center">
+  <img src="img/example_case_systematik_zufluss_stromspeicher_ES2.png" width="80%" />
+  <br>
+  <strong>Abbildung 10: Erstellung Zuflüsse für Stromspeicher</strong>
+</p>
+
+Für die Erstellung der Zuflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromspeicher aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Zufluss -> Stromspeicher)
+2. Einen Reiter auswahlen (z.B. ES2)
+3. Energieverbindung von PV-Anlage zu Prosumstorer entsprechend auf Ja setzen (ES2 -> PV2, ES3 -> PV3)
+4. Energieverbindung von Stromnetz zu Prosumstorer auf ja setzen
+
+In Abbildung 11 sind die fertigen Einstellungen für die Stromspeicher ES2 und ES3 zu sehen.
+
+<p align="center">
+  <img src="img/example_case_systematik_zufluss_stromspeicher_all_finished.png" width="80%" />
+  <br>
+  <strong>Abbildung 10: Fertige Einstellungen der Zuflüsse für Stromspeicher</strong>
+</p>
+
+#### Stromnetz
+
+An dieser Stelle können die Stromspeicher und PV-Anlagen ausgewählt werden, die eine Energieverbindung mit dem Stromnetz haben sollen. Es kann ebenfalls ausgewählt werden, ob eine Energieverbindung vom Strommarkt bestehen soll.
+
+<p align="center">
+  <img src="img/example_case_systematik_zufluss_stromnetz.png" width="80%" />
+  <br>
+  <strong>Abbildung 10: Erstellung Zuflüsse für Stromnetz</strong>
+</p>
+
+Für die Erstellung der Zuflüsse folgende Schritte ausführen:
+
+1. Menüpunkt Stromnetz aus der Baumansicht auswählen (Initiales Jahr -> Systematik -> Zufluss -> Stromnetz)
+2. Energieverbindung von Stromspeicher zu Prosumstorer für alle Stromspeicher auf Ja setzen (ES2, ES3)
+4. Energieverbindung von PV-Anlage zu Prosumstorer für alle PV-Anlagen auf Ja setzen (PV1, PV2, PV3)
+5. Energieverbindung von Strommarkt zu Prosumstorer auf ja setzen
