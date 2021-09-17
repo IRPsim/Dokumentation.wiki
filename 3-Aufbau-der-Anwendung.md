@@ -262,6 +262,46 @@ Für die verschiedenen elektrischen Lasten werden hier unterschiedliche Reiter e
 
 <!-- TODO: Hinzufügen -->
 
+#### Zufluss
+
+<!-- TODO: Hinzufügen -->
+
+#### Abfluss
+
+<!-- TODO: Hinzufügen -->
+
+## Koordination
+
+<!-- TODO: Hinzufügen -->
+
+### Prosumerzugehörigkeit
+
+<!-- TODO: Hinzufügen -->
+
+#### Optimierungshoheit
+
+<!-- TODO: Hinzufügen -->
+
+#### Bilanzierungshoheit
+
+<!-- TODO: Hinzufügen -->
+
+### Organisationszugehörigkeit
+
+<!-- TODO: Hinzufügen -->
+
+#### Optimierungshoheit
+
+<!-- TODO: Hinzufügen -->
+
+#### Bilanzierungshoheit
+
+<!-- TODO: Hinzufügen -->
+
+## Geschäftsmodelle
+
+<!-- TODO: Hinzufügen -->
+
 ## Märkte
 
 In diesem Bereich werden Marktpreise und Marktrestriktionen der Optimierung festgelegt. Unter Optimierungshoheit wird definiert, welcher Unternehmensbereich die Optimierungshoheit über einzelne Märkte innehat. Unter Kurswerte wird der Wechselkurs zwischen CHF und EUR angegeben.
@@ -574,7 +614,435 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
 | Windgeschwindigkeit | Hier kann die regionsbezogene Windgeschwindigkeit als Zeitreihe festlegt werden. |
 | Messhöhe Windgeschwindigkeit | Legt die Höhe in Metern fest, in der die Windgeschwindigkeit gemessen wird. |
 | Rauhigkeitslänge | Legt die Rauigkeitslänge in Metern fest, in der die mittlere Windgeschwindigkeit theoretisch den Wert Null erreicht. |
-<center>
 
+<center>
   <strong>Tabelle 25: Beschreibung der Einstellungen für Windgeschwindigkeit</strong>
+</center>
+
+## Seitenmenü
+
+Über das Seitenmenü können die Szenarioverwaltung, die Jobverwaltung, die Jobsteuerung, die Anwendunginformationen und Meldungen erreicht werden. Dazu wird jeweils eine neue Ansicht dargestellt. Außerdem kann die Druckansicht ein- bzw. ausgeschaltet werden und das gepinnte Element angezeigt werden.
+
+<p align="center">
+  <img src="img/side_menu.png"" width="5%" />
+  <br>
+  <strong>Abbildung 15: Seitenmenü</strong>
+</p>
+
+Die Funktionen der einzelnen Buttons ist im folgenden erläutert.
+
+| Button | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/side_menu_pin.png"> | Pin | Wenn ein Element mittels des Pin-Button angepinnt worden ist, kann es über diesen Button angezeigt werden. |
+| <img src="img/side_menu_print.png"> | Druckansicht | Mit dem Druckansicht-Button wird die Oberfläche der Anwendung so verändert, das sie optimal für das Ausdrucken angezeigt wird. Durch erneutes Drücken wird sie wieder in die ursprüngliche Form zurück verändert. |
+| <img src="img/side_menu_scenario_management.png"> | Szenarioverwaltung | An dieser Stelle kann die Szenarioverwaltung aufgerufen werden. Dort können Szenarien gesucht, geladen oder gelöscht werden. Ebenfalls kann das aktuelle Szenario gespeichert werden. |
+| <img src="img/side_menu_job_management.png"> | Jobverwaltung | Über diesen Button kann die Jobverwaltung angezeigt werden. Sie zeigt den Zustand der verschiedenen Jobs an. Hier ist zu sehen, ob ein Job läuft, fehlgeschlagen oder erfolgreich beendet worden ist. Außerdem können die Ergebnisse angezeigt oder der Job gelöscht werden. |
+| <img src="img/side_menu_job_control.png"> | Jobsteuerung | In der Jobsteuerung können neue Jobs gestartet werden. Außerdem werden Informationen zu dem aktuell geladenen Job angezeigt. |
+| <img src="img/side_menu_application_information.png"> | Anwendungsinformationen | Die Auswahl für Anwenungsinformationen zeigt die aktuelle Version des Backends an, sowie alle Verfügbaren Optimierungsmodelle. Es kann an dieser Stelle auch der Cache der Anwendung gelöscht werden, falls unvorhergesehen Fehler auftreten. |
+| <img src="img/side_menu_messages.png"> | Meldungen | Im Menüpunkt Meldungen werden in einem Log durch die Anwendung erzeugte Nachrichten angezeigt. Diese helfen im Fall eines Fehlers, dem Entwickler der Anwendung bei der Fehlersuche. |
+
+<center>
+  <strong>Tabelle 26: Beschreibung der Buttons des Seitenmenüs</strong>
+</center>
+
+### Szenarioverwaltung
+
+In der Szenarioverwaltung werden alle gespeicherten Szenarien in einer Tabelle angezeigt. Zu jedem Eintrag ist das Datum der Erstellung, der Name des Erstellers und eine Beschreibung dargestellt.
+
+<p align="center">
+  <img src="img/scenario_management.png"" />
+  <br>
+  <strong>Abbildung 16: Szenarioverwaltung</strong>
+</p>
+
+In der Kopfzeile können die Spalten "Ersteller", "Name" und "Beschreibung" durch die Eingabe eines Begriffs gefiltert werden, so dass nur noch die Einträge angezeigt werden, die diesen Begriff in der jeweiligen Spalte enthalten. Einzelne Szenarien innerhalb der Tabelle können mittels eines Buttons gelöscht werden. Außerdem kann ein Szenario mittels des Laden-Button in die Anwendung geladen werden. Das aktuell geladene Szenario kann mittels der Eingabefelder unterhalb der Tabelle gespeichert werden. Dafür müssen der Szenarioname, der Name des Erstellers und eine Beschreibung eingegeben werden. Mittels des Hinzufügen-Buttons wird das Szenario gespeichert und erscheint im Anschluss in der Liste.
+
+### Jobverwaltung
+
+In der Jobverwaltung werden alle gestarteten Job angezeigt. Zu jedem Eintrag ist der Fortschritt, der Ersteller, eine Modellbeschreibung, die Ausprägung, das Parameteraugenmerk, die Stützjahre, die Start- und Endzeit, der Erstellungzeitpunkt, die Anzahl der Jahre und der Status des Jobs dargestellt.
+
+<p align="center">
+  <img src="img/job_management.png" />
+  <br>
+  <strong>Abbildung 17: Szenarioverwaltung</strong>
+</p>
+
+In der Kopfzeile können die Spalten "Ersteller", "Modellbeschreibung", "Ausprägung", "Parameteraugenmerk" und "Stützjahre" durch die Eingabe eines Begriffs gefiltert werden, so dass nur noch die Einträge angezeigt werden, die diesen Begriff in der jeweiligen Spalte enthalten. Mittels eines Aktualisieren-Buttons kann die Tabelle aktualisiert werden, so so dass z.B. der aktuelle Wert des Fortschritts eines Jobs angezeigt wird. Für jeden Job gibt es einen Abbrechen, bzw. Löschen-Button. Wenn man diesen bei einem laufenden Job benutzt, wird dieser Job abgebrochen. Bei allen anderen Jobs wird der jeweilige Job gelöscht. Der Button zum Anzeigen der Ergebnisse läd die Ergebnisse eines erfolgreich abgeschlossenen Jobs und zeigt sie in einem neuen Reiter in der Hauptansicht an. Für einen Job können verschiedene Status angezeigt werden. Im Folgenden sind diese kurz beschrieben.
+
+| Status | Beschreibung |
+|---|---|
+| RUNNING | Der Job läuft derzeit. Wie weit er fortgeschritten ist, kann in der Fortschrittsspalte abgelesen werden. Möglicherweise muss der Aktualisieren Button gedrückt werden, um einen aktuellen Wert zu erhalten. |
+| WAITING | Derzeit läuft bereits ein Job, weshalb dieser Job warten muss, bis der Andere fertig gestellt worden ist. |
+| FINISHED | Der Job ist erfolgreich abgeschlossen worden. Die Ergebnisse können mittels des Anzeigen-Buttons in der Hauptansicht angezeigt werden. |
+| ABORTED | Ein Job mit dem Status ABORTED ist mittels des Abbrechen-Buttons abgebrochen worden. |
+| INTERRUPTED | Dieser Job ist unterbrochen worden. Das kann z.B. passieren, wenn das Backend, während der Job läuft, ausfällt oder neu gestartet wird. |
+| FINISHEDERROR | Der Job wurde abgeschlossen. Dabei sind aber Fehler aufgetreten. |
+| ERROR | Bei der Bearbeitung des Jobs ist ein Fehler aufgetreten und er konnte nicht erfolgreich abgeschlossen werden. |
+
+<center>
+  <strong>Tabelle 27: Beschreibung verschiedener Status bei der Ausführung eines Jobs</strong>
+</center>
+
+### Jobsteuerung
+
+In der Jobsteuerung kann für das aktuell geladene Szenario ein neuer Job gestartet werden. Dazu muss die Geschäftsmodellbeschreibung, die Ausprägung, das Parameteraugenwerk und der Name des Erstellers in der Eingabemaske angegeben werden. Mit drücken des "Job starten"-Buttons wird der Job gestartet. Er kann jederzeit mittels des "Job abbrechen"-Buttons abgebrochen werden.
+
+<p align="center">
+  <img src="img/job_control.png" />
+  <br>
+  <strong>Abbildung 18: Jobsteuerung</strong>
+</p>
+
+Ist ein neuer Job gestartet worden, wird für diesen die Startzeit, die Verbleibende Zeit bis zu Fertigstellung, die bisherige Dauer und der erwartete Fertigungszeitpunkt angezeigt. Über einen Forschrittbalken wird mittels eines Prozentwertes der aktuelle Fortschritt dargestellt. Darunter befindet sich die aktuelle Bearbeitungsphase im Wortlaut.
+
+<!-- TODO: verschiedene Phasen aufzählen und beschreiben? -->
+
+Ist der Job abgeschlossen, dann können im nachhinein verschiedene Dateien heruntergeladen werden. Dabei stehen zur Auswahl: die Eingabedatei des Szenarios, eine Logdatei des Optimierungslaufes, eine CSV-Datei mit den verschiedenen Werten, die Ausgabedatei des Szenarios. Ausserdem können die Parameter über GDX exportiert werden. 
+
+Zusätzlich zu einem Optimierungslauf kann eine Sensitivitätsanalyse gestartet werden. Dazu müssen vorher Parameter bestimmt werden, die zwischen zwei verschiedenen Werten variiert werden sollen. Durch drücken des Buttons "Sensitivitätsanalyse wird ein neues Fenster geöffnet. Dort wird angezeigt, wieviele Parameter zum variieren ausgewählt worden sind. Über ein Eingabefeld kann ausgewählt werden, in wie vielen Schritten ein Parameter zischen den zwei gewählten Parametern verändert werden kann. Zusätzlich kann noch die Art der Verschneidung der verschiedenen Parameter bestimmt werden. Zur Auswahl stehen hier Verschneidung und Kreuzprodukt. Sind alle Einstellungen durchgeführt worden wird die Anzahl der durchzuführenden Optimierungsläufe angezeigt. Mittels Buttons kann man die Optimierungsläufe starten oder die Sensitivitiätsanalyse abbrechen.
+
+<p align="center">
+  <img src="img/sensitivity_analysis.png" width="75%" />
+  <br>
+  <strong>Abbildung 18: Sensivitätsanalyse</strong>
+</p>
+
+### Anwendungsinformationen
+
+In den Anwendungsinformationen ist die aktuelle Version der Anwendung zu sehen. Außerdem sind alle verfügbaren Modelldefinitionen aufgelistet. Sollte es Probleme mit der Anwendung geben, kann man über den "Cache löschen"-Button den Browsercache der Anwendung löschen. Für Entwickler gibt es die Möglichkeit Frontendstrukturen zu testen, indem man solche Strukturen hochladen kann, um sie in der Anwendung anzeigen zu können.
+
+<p align="center">
+  <img src="img/application_information.png" />
+  <br>
+  <strong>Abbildung 19: Sensivitätsanalyse</strong>
+</p>
+
+### Meldungen
+
+Im Reiter Meldungen können über ein Log verschiedene Informationen eingesehen werden, die von der Anwendung bei bestimmten Ereignissen erzeugt worden sind.
+
+<p align="center">
+  <img src="img/log.png" />
+  <br>
+  <strong>Abbildung 20: Log-Nachrichten</strong>
+</p>
+
+Die Log-Nachrichten werden in einer Tabelle angezeigt. Diese stellt das Log-Level, den Titel, die Nachricht und die Zeit zu der das Ereignis aufgetreten ist, dar. Mittels eines Buttons am Ende jeder Zeile, kann der Eintrag aus dem Log gelöscht werden. Im folgenden sind verschiedenen Arten von Einträgen kurz erklärt.
+
+| Log-Level | Funktion | Beschreibung |
+|---|---|---|
+| <span style="background-color: #d9edf7;  color: black;">&nbsp;info&nbsp;</span> | Information | Wenn bestimmte Funktionen ausgeführt worden sind, z.B. die Auswahl eines Prognoseszenarios, dann wird das als info im Log angezeigt. |
+| <span style="background-color: #dff0d8;  color: black;">&nbsp;success&nbsp;</span> | Erfolg | Zeigt das erfolgreiche Abschließen einer Funktion an. |
+| <span style="background-color: #fcf8e3; color: black;">&nbsp;warning&nbsp;</span> | Warnung | Die Meldung wird angezeigt, wenn Fehler aufgetreten ist, welcher die Funktion der Anwendung nicht einschränkt. |
+| <span style="background-color: red; color: black;">&nbsp;error&nbsp;</span> | Fehler | Wenn ein Fehler auftritt, der die Funktion der Anwendung beeinträchtigt oder einschränkt, wird diese Meldung angezeigt. |
+| <span style="background-color: #ffffff; color: black;">&nbsp;undefined&nbsp;</span> | Nicht definiert | Dieser Log-Eintrag kann keiner Kategorie zugeordnet werden. |
+
+<center>
+  <strong>Tabelle 28: Beschreibung der Log-Level</strong>
+</center>
+
+Über der Tabelle befinden sich drei Buttons, mit denen jeweils mehrere Einträge gleichzeitig gelöscht werden können.
+
+| Button | Funktion | Beschreibung |
+|---|---|---|
+| img | Alle löschen | Löscht alle Log-Einträge. |
+| img | Alle Warnungen löschen | Löscht alle Log-Einträge vom Log-Level <span style="background-color: #fcf8e3; color: black;">&nbsp;warning&nbsp;</span>. |
+| img | Alle Fehler löschen | Löscht alle Log-Einträge vom Log-Level <span style="background-color: red; color: black;">&nbsp;error&nbsp;</span>. |
+
+<center>
+  <strong>Tabelle 29: Beschreibung der Buttons in der Meldungen-Ansicht</strong>
+</center>
+
+## Stammdaten
+
+<!-- TODO: Wofür ist das? -->
+
+### Verwaltung von Stammdaten
+
+Bei der Verwaltung von Stammdaten werden die einzelnen hinzugefügten Stammdaten in einer Tabelle angezeigt. <!-- TODO: Genauer beschreiben -->
+
+<p align="center">
+  <img src="img/stammdaten.png" />
+  <br>
+  <strong>Abbildung 21: Verwaltung von Stammdaten</strong>
+</p>
+
+Es ist möglich mehrere oder alle Einträge von Stammdaten in der Tabelle gleichzeitig auszuwählen, um z.B. mehrere Einträge gleichzeitig zu exportieren. Dafür befindet sich vor jedem eintrag eine Spalte mit Häkchen (✓). Klickt man bei einem Eintrag auf dieses Häkchen, wird die Zeile blau hervorgehoben, um zu zeigen, dass sie ausgewählt worden ist. Dies kann bei beliebig vielen Zeilen wiederholt werden. Möchte man alle Zeilen auf einmal auswählen, dann kann man in die Kopfzeile der Häkchenspalte klicken.
+
+<p align="center">
+  <img src="img/stammdaten_select.png" width="55%" />
+  <br>
+  <strong>Abbildung 22: Einträge selektieren</strong>
+</p>
+
+In der rechten oberen Ecke der Stammdatentabelle befindet sich ein Button <img src="img/stammdaten_menu_button.png" height="15px">. Über diesen Button lässt sich ein Menü öffnen.
+
+<p align="center">
+  <img src="img/stammdaten_menu.png" width="35%" />
+  <br>
+  <strong>Abbildung 23: Menü der Stammdatentabelle</strong>
+</p>
+
+Die einzelnen Einträge sind des Menüs sind im folgenden erklärt.
+
+| Eintrag | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/stammdaten_menu_entry_reset.png"> | Alle Filter zurücksetzen | Setzt alle Filter für jede Spalte zurück, in dem es die Filterwörter entfernt. |
+| <img src="img/stammdaten_menu_entry_new.png"> | Stammdatum neu anlegen | An dieser Stelle kann ein neues Stammdatum angelegt werden. Es erscheint im Anschluss in der Tabelle. Dazu öffnet sich ein neues Fenster, in dem die Daten für den neuen Eintrag eingegeben werden können. <br><center><img src="img/stammdaten_new_entry_window.png"><br><strong> Abbildung 23.1: Stammdaten hinzufügen</strong></center><br> |
+| <img src="img/stammdaten_menu_entry_export.png"> | Markierte Stammdaten exportieren | Mittels Häkchen ausgewählte Stammdateneinträge können an dieser Stelle exportiert werden. Dazu öffnet sich ein neues Fenster. <br><center><img src="img/stammdaten_export_window.png"><br><strong> Abbildung 23.2: Export von Stammdaten</strong></center><br> In diesem Fenster werden die zu exportierenden Stammdaten noch einmal aufgelistet und ggf. fehlende Referenzen aufgezeigt. Diese können an dieser Stelle dem Export hinzugefügt werden. |
+| <img src="img/stammdaten_menu_entry_save_table.png"> | Einstellungen der Tabelle im Browser speichern | Speichert die aktuellen Tabelleneinstellungen mittels eines Cookies im Browser. Dazu zählen ausgeblendete Spalten und nach welcher Spalte sortiert worden ist. |
+| <img src="img/stammdaten_menu_entry_import.png"> | Stammdaten importieren | ber diesen Menüeintrag können Stammdaten importiert werden. Dazu öffnet sich ein neues Fenster. <br><center><img src="img/stammdaten_import_window.png"><br><strong> Abbildung 23.3: Import von Stammdaten</strong></center><br> In diesem Fenster können Dateien mittels Drag and Drop in den Auswahlbereich hinzugefügt werden. Alternativ kann auch in den Auswahlbereich geklickt werden und es öffnet sich ein Dateiauswahlfenster. Dort können eine oder mehrere Dateien ausgewählt werden. Durch Klick auf den Start Button werden die Stammdaten importiert.  <!-- TODO: Dateiformat? --> |
+| <img src="img/stammdaten_menu_entry_import_time_series.png"> | Zeitreihen-Daten für Stammdaten importieren | An dieser Stelle können Zeitreihen-Daten für bereits vorhandene Stammdaten importiert werden. Die erfolgt durch öffnen eines neuen Fenster analog zum Import von Stammdaten. |
+| <img src="img/stammdaten_menu_entry_columns.png"> | Ein- und Ausblenden von Spalten | Unterhalb des Menüeintrags "Spalten:" befinden sich weitere Einträge die entweder mit einem ✖ oder einem ✓ beginnen. Diese Einträge dienen zum Ein- oder Ausblenden von Spalten. Dabei zeigt das Symbol ✖ an, dass die Spalte ausgeblendet und das Symbol ✓, dass die Spalte eingeblendet ist. Werden die einzelnen Einträge angeklickt, ändert sich das Symbol jeweils und blendet die Spalte ein oder aus. Das Menü schließt sich dabei nicht. |
+
+<center>
+  <strong>Tabelle 30: Beschreibung der Einträge des Menüs der Stammdatentabelle</strong>
+</center>
+
+Die Spalte am weitesten Rechts ist die Aktionen-Spalte. Sie kann nicht ausgeblendet werden und bietet zusätzliche Aktionen für jede Zeile. Dazu sind dort verschiedene Symbole dargestellt. Diese können angeklickt werden um eine Aktion zu starten. Im folgenden sind die verschiedenen Aktionen für die einzelnen Symbole erklärt.
+<!-- TODO: Aktionen Spalte -->
+
+| Icon | Funktion | Beschreibung |
+|---|---|---|
+| img | Bearbeiten | Mit diesem Button kann der aktuelle Eintrag bearbeitet werden. Dazu öffnet sich ein neues Fenster. |
+| img | Kopieren | An dieser Stelle kann der aktuelle Eintrag kopiert werden, um einen neuen Eintrag zu erstellen. Das sich dabei öffnende Fenster ist äquivalent zu dem Fenster des Bearbeitungs-Buttons. |
+| img | Löschen | Mit diesem Button kann der aktuelle Eintrag gelöscht werden. Dabei wird noch einmal nachgefragt, ob man wirklich löschen will. |
+| img | Export | Der aktuelle Eintrag kann mittels dieses Buttons als Excel-Dokument exportiert und heruntergeladen werden. |
+| img | Algebraischen Datensatz definieren | ? |
+
+<center>
+  <strong>Tabelle 31: Beschreibung der Symbole der Aktionenspalte</strong>
+</center>
+
+Ist die Anzahl der gespeicherten Stammdaten sehr groß, werden sie nicht mehr auf einer Seite innerhalb der Tabelle angezeigt, sondern auf mehrere Seite verteilt. Links unterhalb der Tabelle befindet sich die Seitenauswahl. Dort wird angezeigt, wie viele Seiten gespeicherter Stammdaten es gibt.
+
+<p align="center">
+  <img src="img/stammdaten_page_selection.png" width="55%" />
+  <br>
+  <strong>Abbildung 24: Stammdatentabelle Seitenauswahl</strong>
+</p>
+
+Die Seitenauswahl zeigt die aktuelle Seite, sowie die Gesamtanzahl der Seiten an. Mittels der Buttons "Seite zurück" <img src="img/stammdaten_page_selection_back.png" height="15px"> und "Nächste Seite" <img src="img/stammdaten_page_selection_next.png" height="15px">![buttons]( kann jeweils eine Seite zurück oder vor gesprungen werden. Mit dem Button "Zum Anfang" <img src="img/stammdaten_page_selection_start.png" height="15px"> kann zur ersten Seite gesprungen und mit dem Button "Zum Ende" <img src="img/stammdaten_page_selection_end.png" height="15px"> kann zur letzten Seite gesprungen werden. Die aktuelle Seitenzahl kann auch direkt in das Textfeld eingegeben werden, um zu dieser Seite zu springen. Im Dropdown-Menü rechts neben den Buttons kann eingestellt werden, wieviele Tabelleneinträge pro Seite angezeigt werden können. Dazu gibt es die Einträge 15, 30, 50 und 100.
+
+Rechts unterhalb der Tabelle werden die aktuell angezeigten Einträge, sowie die Gesamtanzahl der Stammdateneinträge angezeigt.
+
+### Verwaltung von Prognoseszenarien
+
+<!-- TODO: Ist das richtig? -->
+In der Verwaltung von Prognoseszenarien können Szenarien hinzugefügt, bearbeitet oder gelöscht werden. Die vorhandenen Szenarien werden dabei in einer Tabelle mit den Spalten Bezugsjahr und Szenarien dargestellt. Unterhalb dieser befindet sich eine Zeile, um einen neuen Eintrag hinzuzufügen. Dort muss ein Bezugsjahr und ein oder mehrere Szenarien eingetragen werden. Mit dem Hinzufügen-Button wird der neue Eintrag der Tabelle hinzugefügt.
+
+<p align="center">
+  <img src="img/scenario_administration.png" />
+  <br>
+  <strong>Abbildung 25: Ansicht für die Verwaltung von Prognoseszenarien</strong>
+</p>
+
+Hinter jedem Tabelleneintrag befinden sich zwei Symbole. Ihre Funktion ist im folgenden erklärt.
+
+| Icon | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/scenario_administration_icon_edit.png"> | Bearbeiten | Der aktuelle Eintrag wird bearbeitet. |
+| <img src="img/scenario_administration_icon_delete.png"> | Löschen | Der aktuelle Eintrag wird gelöscht. |
+
+<center>
+  <strong>Tabelle 32: Beschreibung der Symbole der Tabelle in der sVerwaltung von Prognoseszenarien</strong>
+</center>
+
+Beim drücken des Editieren-Symbols bei einem Eintrag wird die Ansicht verändert, indem man nun alle Szenarien und ihre Stelle bearbeiten kann. Es können einzelne Szenarien gelöscht werden oder neue hinzugefügt werden. Zum löschen kann das <span style="color: red;">✖</span>-Symbol hinter einem Eintrag gedrückt werden. Um einen neuen Eintrag hinzuzufügen, kann die letzte Zeile des Editierungsbereichs genutzt werden. Dort kann die Stelle und ein Szenario eingetragen werden. Mittels des <span style="color: lightblue;">＋</span>-Symbols wird der Eintrag hinzugefügt. 
+
+<p align="center">
+  <img src="img/scenario_administration_edit.png" />
+  <br>
+  <strong>Abbildung 26: Editieren von Prognoseszenarien</strong>
+</p>
+
+Mittels <img src="img/scenario_administration_icon_save.png" height="15px"> können alle Änderungen gespeichert und mittels <img src="img/scenario_administration_icon_undo.png" height="15px"> rückgangig gemacht werden. Diese beiden Symbole befinden sich in der rechten oberen Ecke.
+
+## Zeitreihenanzeige
+
+Die Zeitrehenanzeige dient dazu, in der Anwendung gespeicherte Zeitreihen zu visualisieren. Im folgenden ist die Oberfläche der Zeitreihenanzeige dargestellt und ihre Elemente erklärt.
+
+<p align="center">
+  <img src="img/timeseries_display.png" />
+  <br>
+  <strong>Abbildung 27: Ansicht für die Zeitrehenanzeige</strong>
+</p>
+
+Um eine Zeitreihe darstellen zu können, muss als erstes ein Stammdatum ausgewählt werden. Dazu kann in das Textfeld "Stammdatum" geklickt werden und es öffnet sich ein Dropdown-Menü, indem alle verfügbaren Stammdaten, die eine Zeitreihe sind, dargestellt werden. Durch Eingabe von Text in das Textfeld kann die Auswahl gefiltert werden. Wähl man nun ein Stammdatum aus wird es blau hinterlegt in dem Textfeld angezeigt. Möchte man ein anderes Stammdatum auswählen, kann man das aktuell ausgewählte Stammdatum mittels des ✖-Symbols löschen. Andernfalls kann man auch das aktuelle Stammdatum direkt mit einem anderen ersetzen, indem man direkt hinter dieses in das Textfeld klickt und ein anderes aus der Liste im Dropdown-Menü auswählt.
+
+Als nächstes muss ein Szenario ausgewählt werden, welches dieses Stammdatum enthält. Durch Klicken in das Auswahlfeld öffnet sich ein Dropdown-Menü mit den verfügbaren Szenarien und mittels Klick wird es ausgewählt.
+
+Nach der Auswahl des Szenarios werden im Feld "Jahre" ein oder mehrere Jahre angezeigt. Hier können ein einzelnes oder mehrere Jahre mittels "STRG + Klick" ausgewählt werden.
+
+Durch Drücken des Hinzufügen-Buttons wird das Stammdatum der Liste selektierter Datensätze hinzugefügt. Das ganze kann mit mehreren Stammdatensätzen erfolgen. Diese werden dann alle in der Liste dargestellt. Im folgenden ist ein Beispiel für mehrere hinzugefügte Datensätze.
+
+<p align="center">
+  <img src="img/timeseries_display_filled.png" />
+  <br>
+  <strong>Abbildung 28: Zeitrehenanzeige mit ausgewählten Datensätzen</strong>
+</p>
+
+Ein Eintrag aus der Tabelle für selektierte Datensätze kann mittels des <span style="color: lightblue;">✖</span>-Symbols wieder aus der Tabelle entfernt werden. Hat man alle gewünschten Datensätze ausgewählt, dann kann man diese mittels des "2D-Ansicht" und "3D-Ansicht" visualisieren.
+
+In der 2D-Ansicht wird die Zeitreihen als zweidimensionaler Plot abgebildet. Die x-Achse stellt dabei die einelnen Zeitschritte und die y-Achse die Werte der Zeitreihe dar. Dabei werden alle ausgewählten Zeitreihen in der selben Grafik mittels unterschiedlicher Farben gezeichnet. Wenn man den Mauszeiger über den Plot bewegt, dann werden die Werte für den aktuellen Zeitschritt unterhalb des Mauszeigers, rechts oben im Plot angezeigt.
+
+<p align="center">
+  <img src="img/timeseries_display_2D.png" />
+  <br>
+  <strong>Abbildung 29: Zeitrehenanzeige 2D-Ansicht</strong>
+</p>
+
+Im oberen rechten Bereich der 2D-Ansicht sind zwei Icons zu sehen. Ihre Funktion ist im folgenden erklärt.
+
+| Icon | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/timeseries_display_2D_aggregation_icon.png"> | Aggregation | Mit dem Aggregations-Button können verschiedene Aggregierungen ausgewählt werden. Dadurch wird die 2D-Ansicht angepasst. Dazu wird nach klicken des Icons ein Dropdown-Menü eingeblendet. <br><center><img src="img/timeseries_display_aggregation.png"><br><strong> Abbildung 29.1: Aggregation</strong></center><br> Über das Dropdown-Menü können die folgenden Aggregationen ausgewählt werden: <ul><li>keine Aggregation</li><li>Summe</li><li>Durchschnitt</li><li>Perzentil 10% ¦ 50% ¦ 90%</li><li>Perzentil 25% ¦ 50% ¦ 75%</li><li>Perzentil 20% ¦ 70% ¦ 90%</li></ul> |
+| <img src="img/timeseries_display_2D_save_icon.png">  | Speichern | Die aktuelle 2D-Ansicht kann mittels dieses Buttons gespeichert werden. Dazu wird ein PNG-Bild heruntergeladen. |
+
+<center>
+  <strong>Tabelle 33: Beschreibung der Buttons des Diagramms</strong>
+</center>
+
+Um die 3D-Ansicht anzeigen zu können muss erst eine Id aus dem Dropdown-Menü "Id für 3D-Darstellung" ausgewählt werden. Die Id ist dabei die gleiche Id, die ein Datensatz in der Tabelle für selektierte Datensätze besitzt. Durch Auswahl einer Id wird der Button für die 3D-Ansicht freigeschaltet. Durch klicken dieses Buttons wird die 3D-Ansicht generiert.
+
+<p align="center">
+  <img src="img/timeseries_display_3D.png" />
+  <br>
+  <strong>Abbildung 30: Zeitrehenanzeige 3D-Ansicht</strong>
+</p>
+
+Nach der Generierung der 3D-Ansicht wird die Zeitreihe in einem 3D-Plot dargestellt. In diesem sind die drei Achsen zu sehen. Dabei stellt die x-Achse die ?? dar. Die y-Achse zeigt die einzelnen Zeitschritte und die z-Achse die Werte der Zeitreihe. Zusätzlich wird eine Farbskala angezeigt. Diese zeigt die verschiedenen Farben fpr die verschiedenen Werte der Zeitreihe.
+
+Um sich in der 3D-Ansicht zu bewegen wird die Maus verwendet. Durch drücken und halten der linken Maustaste kann mittels Bewegung der Maus die 3D-Ansicht rotiert werden. Dückt und hält man die rechte Maustaste, kann mittels Bewegung der Maus die 3D-Ansicht verschoben werden. Beim drücken und halten der mittleren Maustaste, bzw. des Mausrads kann durch Bewegung der Maus die 3D-Ansicht gezoomt werden. Wenn man den Mauszeiger über die 3D-Ansicht bewegt wird am oberen Rand der Ansicht eine Menüleiste eingeblendet.
+
+<p align="center">
+  <img src="img/timeseries_display_3D_menu.png" width="50%" />
+  <br>
+  <strong>Abbildung 30: Menü für die Zeitrehenanzeige 3D-Ansicht</strong>
+</p>
+
+Die Funktionen der einzelnen Menüicons ist im folgenden erklärt.
+
+| Icon | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/timeseries_display_3D_menu_download.png"> | Download | Über dieses Menüicon kann der 3D-Plot gespeichert werden. Er wird dazu als PNG-Bild heruntergeladen. |
+| <img src="img/timeseries_display_3D_menu_edit.png"> | Edit | Mittels dieses Icons kann der 3D-Plot auf plot.ly bearbeitet werden. (Wird für diese Anwendung nicht benötigt.) |
+| <img src="img/timeseries_display_3D_menu_zoom.png"> | Zoom | Stellt eine zusätzliche Möglichkeit des Zoomens bereit. Durch klicken dieses Icons kann die 3D-Ansicht nun mittels der linken Maustaste und Bewegung der Maus gezoomt werden. |
+| <img src="img/timeseries_display_3D_menu_pan.png"> | Bewegen | Stellt eine zusätzliche Möglichkeit für die Bewegung der 3D-Ansicht bereit. Durch klicken dieses Icons kann die 3D-Ansicht nun mittels der linken Maustaste und Bewegung der Maus bewegt werden. |
+| <img src="img/timeseries_display_3D_menu_rotate.png"> | Rotieren | Stellt eine zusätzliche Möglichkeit für die Rotation der 3D-Ansicht bereit. Durch klicken dieses Icons kann die 3D-Ansicht nun mittels der linken Maustaste und Bewegung der Maus rotiert werden. |
+| <img src="img/timeseries_display_3D_menu_turnable_rotation.png"> | ? | ? |
+| <img src="img/timeseries_display_3D_menu_reset_camera.png"> | Kamera zurücksetzen | Setzt die 3D-Ansicht auf die Ausgangsposition zurück. Dabei werden alle Zoom-Aktionen, Verschiebungen und Rotationen zurückgesetzt. |
+| <img src="img/timeseries_display_3D_menu_reset_last_save.png"> | Kamera auf letzte gespeicherte Position zurücksetzen | Setzt die 3D-Ansicht auf die letzte gespeicherte Position zurück. Dabei werden alle Zoom-Aktionen, Verschiebungen und Rotationen zurückgesetzt. |
+| <img src="img/timeseries_display_3D_menu_toggle.png"> | ? | ? |
+| <img src="img/timeseries_display_3D_menu_link.png"> | Link zu plot.ly | Ein Link zu plot.ly, dem Entwickler der für die 3D-Visualisierung verwendeten Programmbibliothek. |
+
+<center>
+  <strong>Tabelle 34: Beschreibung der Symbole des Menüs der 3D-Ansicht der Zeitreihenanzeige</strong>
+</center>
+
+Rechts neben dem 3D-Plot können verschiedene Einstellungen vorgenommen werden. Dabei lässt sich mittels Dropdown-Menüs die Auflösung der y-Achse, sowie die Aggregation mit der x-Achse verändern. Folgende Auflösungen und Aggregationen sind dabei möglich:
+
+* Original
+* Sekunde/n
+* Minute/n
+* Stunde/n
+* Tag/e
+* Woche/n
+* Jahr/e
+
+Ist sowohl eine x-Achsen Aggregation ausgewählt worden, dann kann ein Aggregationstype mittels Dropdown-Menü ausgewählt werden. Folgende Aggregationstypen sind dabei möglich:
+
+* Summe
+* Durchschnitt
+* Maximum
+* Minimum
+
+Zur besseren Lesbarkeit der 3D-Ansicht der Zeitreihe können verschiedene Farbskalen verwendet werden. Diese können über ein Dropdown-Menü ausgewählt werden. Die folgenden Farbskalen sind dabei vorhanden:
+
+* Greys
+* YIGnBu
+* Greens
+* YIOrRd
+* Bluered
+* RdBu
+* Reds
+* Blues
+* Picnic
+* Rainbow
+* Portland
+* Jet
+* Hot
+* Blackbody
+* Earth
+* Electric
+* Viridis
+
+## GDX
+
+<!--TODO: Grafische Darstellung - Was macht man mit GDX genau? - Gams Optimierung exportieren (Daten haben gdx-Format) Gams-Studio, etc -->
+
+<p align="center">
+  <img src="img/gdx_simulation_select.png">
+  <br>
+  <strong>Abbildung 31: Auswahl von Simulationen</strong>
+</p>
+
+Wenn man in das Eingabefeld *Simulation* klickt, öffnet sich ein Dropdown-Menü in dem alle gespeicherten Simulationen angezeigt werden. Durch die Eingabe von Begriffen kann die Auswahl eingeschränkt werden. Durch Auswahl einer Simulation wird sie in dem Eingabefeld blau hervorgehoben hinzugefügt. Durch drücken des X-Symbols hinter dem Simulationsnamen, kann diese wieder aus der Liste gelöscht werden. Durch erneutes Klicken in das Eingabefeld hinter der bereits hinzugefügten Simulation, können weitere Simulationen hinzugefügt werden. Für jede Simulation ist nun ein Reiter unterhalb des Eingabefeldes erstellt worden. Durch Auswahl eines Reiters kann die Konfiguration für die jeweilige Simulation ausgewählt werden.
+
+<p align="center">
+  <img src="img/gdx_simulations_selected.png">
+  <br>
+  <strong>Abbildung 31: Beispiel für zwei ausgewählte Simulationen</strong>
+</p>
+
+Außerden sind dort drei verschiedene Buttons eingeblendet worden. Im folgenden sind ihre Funktion erklärt.
+
+| Button | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/gdx_button_uebernahme.png"> | Übernahme | ? |
+| <img src="img/gdx_button_save_configuration.png"> | Konfiguration speichern | Die aktuelle Konfiguration kann auf dem Server gespeichert werden. Dazu öffnet sich ein neues Fenster. <br><center><img src="img/gdx_save_window.png"><br><strong> Abbildung 31.1: Konfiguration speichern</strong></center><br> In diesem Fenster muss ein Name für die Konfiguration und der Name des Erstellers eingegeben werden. Mittels des Speichern-Buttons wird die Konfiguration gespeichert. Mit dem Schließen-Button wird das Fenster geschlossen und die Konfiguration **nicht** gespeichert. |
+| <img src="img/gdx_button_load_configuration.png"> | Konfiguration laden | Ist bereits eine Konfiguration auf dem Server gespeichert, kann diese mittels des Landen-Buttons geladen werden. Dazu öffnet sich ein neues Fenster. <br><center><img src="img/gdx_load_window.png"><br><strong> Abbildung 31.2: Konfiguration laden</strong></center><br> In diesem Fenster werden alle gespeicherten Konfigurationen in einer Tabelle angezeigt. Dabei ist für jede Konfiguration die ID, der Name und der Name des Erstellers angegeben. Mittels des Buttons in der Laden-Spalte einer Konfiguration wird diese geladen und das Fenster geschlossen. Mittels des Buttons in der Löschen-Spalte einer Konfiguration wird diese vom Server gelöscht. Dabei wird die Konfiguration **sofort** gelöscht und es gibt **keine** weitere Nachfrage. Durch drücken des Schließen-Buttons kann das Fenster geschlossen werden, ohne eine Konfiguration zu laden. |
+
+<center>
+  <strong>Tabelle 35: Beschreibung der Buttons im GDX</strong>
+</center>
+
+Im Eingabefeld Jahr(e) können ein oder mehrere zu betrachtende Jahre ausgewählt werden. Auch hier kann durch klicken in das Eingabefeld ein Dropdown-Menü geöffnet werden, das alle verfügbaren Jahre anzeigt. Durch Auswahl eines Jahres wird dieses im Eingabefeld blau hervorgehoben angezeigt. Durch drücken des X-Symbols hinter dem Jahr, kann dieses wieder aus dem Feld entfernt werden. Durch erneutes klicken in das Eingabefeld können weitere Jahre hinzugefügt werden.
+
+Das Eingabefeld Parameterauswahl dient zur Auswahl der zu betrachtenden Parameter. Die Auswahl erfolgt analog zur Auswahl der Jahre, jedoch wird für jeden ausgewählten Parameter unterhalb der Parameterauswahl ein Listeneintrag in einer Liste erstellt. Dort können verschiedene Konfigurationen für die einzelnen Einträge vorgenommen werden in dem die einzelnen Werte gesetzt werden. Dabei zeigt ein Statusindikator an der rechten Seite eines Eintrages an, ob alle Werte gesetzt worden sind. Ein <span style="color: green;">✔</span>-Symbol bedeutet, dass alles korrekt eingestellt und ein <span style="color: red;">✖</span>-Symbol bedeutet, dass ein oder mehrere Werte noch nicht gesetzt worden sind.
+
+<p align="center">
+  <img src="img/gdx_complete.png">
+  <br>
+  <strong>Abbildung 32: Ausgewählte Jahre und Parameter</strong>
+</p>
+
+Für jeden Parametereintrag existieren verschiedene Buttons. Die Funktion der Buttons ist in der folgenden Tabelle erklärt.
+
+| Button | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/gdx_button_reset.png"> | Reset auf Ausgangswerte | Setzt alle Einstellungen zu einem Parametereintrag auf ihre Ausgangswerte zurück. |
+| <img src="img/gdx_button_new.png"> | Eintag duplizieren | Dupliziert einen Parametereintrag, so dass er ein weiteres mal in der Liste angezeigt wird. |
+| <img src="img/gdx_button_delete.png"> | Eintrag löschen | Löscht den aktuellen Parametereintrag aus der Liste. Er wird ebenfalls aus der Parameterauswahl entfernt. |
+| <img src="img/gdx_button_combine.png"> | Kombinieren | Erstellt für einen oder mehrere Werte eines Parametereintrages ein weiteres Auswahlfeld. |
+
+<center>
+  <strong>Tabelle 36: Beschreibung der Buttons eines Parametereintrags</strong>
+</center>
+
+Unterhalb der Liste wird eine Zusammenfassung angezeigt. Diese zeigt die Anzahl der Simulationen, der ausgewählten Parameter und und dazu erstellten Konfigurationen an.
+
+Als letztes werden in dieser Ansicht verschiedene Buttons für Vorschau und Export dargestellt. Die Funktion der einzelnen Buttons ist in der folgenden Tabelle kurz erklärt.
+<!-- TODO: Button besser erklären, was wird da genau exportiert. -->
+
+| Button | Funktion | Beschreibung |
+|---|---|---|
+| <img src="img/gdx_button_export.png"> | Exportieren | Läd ein ZIP-Archiv herunter. Dieses ZIP-Archiv enthält die ausgewählten Parameter mit den entsprechenden Konfigurationen der aktuellen Simulation als CSV-Datei. |
+| <img src="img/gdx_button_comparison.png"> | Gegenüberstellung | Läd ein ZIP-Archiv herunter. Dieses ZIP-Archiv enthält die ausgewählten Parameter mit den entsprechenden Konfigurationen der aktuellen Simulation als Gegenüberstellung in einer CSV-Datei. Zusätzlich ist ein Plot der dieser Parameter als PLT-Datei enthalten. |
+| <img src="img/gdx_button_comparison_preview.png"> | Vorschau für die Gegenüberstellung | Zeigt eine Vorschau des Diagramms der Gegenüberstellung an. <br><center><img src="img/gdx_comparison_example.png"><br><strong> Abbildung 32.1: Beispiel für die Vorschau der Gegenüberstellung</strong></center><br> |
+| <img src="img/gdx_button_cost_sales.png"> | Kosten/Umsatz | Läd ein ZIP-Archiv herunter. Dieses ZIP-Archiv enthält die ausgewählten Parameter mit den entsprechenden Konfigurationen der aktuellen Simulation als Kosten-Umsatz-Rechnung in einer CSV-Datei. Zusätzlich ist ein Plot der dieser Parameter als PLT-Datei enthalten. |
+| <img src="img/gdx_button_cost_sales_preview.png"> | Vorschau für Kosten/Umsatz | Zeigt eine Vorschau des Kostennutzendiagramms an. <br><center><img src="img/gdx_cost_sales_example.png"><br><strong> Abbildung 32.2: Beispiel für die Vorschau der Kosten-Umsatz-Rechnung</strong></center><br> |
+
+<center>
+  <strong>Tabelle 37: Beschreibung der Buttons für Vorschau und Export</strong>
 </center>
