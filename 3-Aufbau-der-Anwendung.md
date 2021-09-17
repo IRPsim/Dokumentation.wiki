@@ -8,7 +8,7 @@ Die Hauptansicht der Anwendung besteht aus einem Auswahlmenü im oberen Teil und
 
 Das Auswahlmenü enthält die Punkte IRPopt, Stammdaten, Zeitreihenanzeige, GDX und Dokumentation.
 
-## IRPopt
+# IRPopt
 
 Die IRPopt-Hauptansicht besteht aus einer Elementauswahl in einer Baumstruktur und einer Arbeitsfäche ?? <!-- TODO: Was ist das genau? -->
 Im folgenden sind die einzelnen Elemente der Hauptansicht genauer beschrieben.
@@ -20,7 +20,7 @@ Im folgenden sind die einzelnen Elemente der Hauptansicht genauer beschrieben.
   <strong>Abbildung 2: Ansicht im IRPopt</strong>
 </p>
 
-### Baumansicht
+## Baumansicht
 
 In der Baumansicht werden verschiedene Kategorien zu einem initialen Jahr und ggf. verschiedenen Stützjahren angezeigt. Besitzt ein Element weitere Unterkategorien können diese, durch Klicken auf das Symbol des Elements, aufgeklappt werden. Das aktuell ausgewählte Element ist blau hervorgehoben.
 
@@ -50,16 +50,17 @@ Die Funktionen der Buttons sind im folgenden erklärt.
 | <img src="img/input_icons_add.png">  | Neues Stützjahr | Mit dem "Neues Stützjahr"-Button kann ein neues Stürzjahr dem aktuelle Szenario hinzugefügt werden. |
 | <img src="img/input_icons_remove.png">  | Stützjahr löschen | Mit dem "Stützjahr löschen"-Button kann das aktuell ausgewählte Stützjahr gelöscht werden. |
 
-<strong>Tabelle 1: Beschreibung der Buttons der Baumansicht</strong>
+<center>
+  <strong>Tabelle 1: Beschreibung der Buttons der Baumansicht</strong>
 </center>
 
-### Eingaben IRPopt
+## Eingaben IRPopt
 
 Über das Seitenmenü können pro Jahr verschiedene Kategorien ausgewählt werden. Da nicht alle Kategorien für jedes Stützjahr konfiguriert werden müssen, sind diese nur im initialen Jahr vorhanden und nicht bei den Stützjahren.
 
 Bei den Eingaben gibt es verschiedene Oberfächenelemente, wie Buttons Eingabefelder oder Diagramme, die in einzelnen Kategorien immer wieder vorkommen. Daher ist die Grundfunktion dieser Elemente, und wie man sie ändern kann, im folgenden erklärt.
 
-#### Ja-/Nein-Eingabefeld
+### Ja-/Nein-Eingabefeld
 
 Über das Ja-/Nein-Eingabefeld kann mittels einer Checkbox ein boolescher Wert gesetzt werden. Durch Anklicken des Ja- bzw. Nein-Wertes wird die Checkbox eingeblendet und kann entsprechend verändert werden. Danach wird diese wieder ausgeblendet und nur noch der Ja- bzw. Nein-Wert angezeigt.
 
@@ -69,7 +70,7 @@ Bei den Eingaben gibt es verschiedene Oberfächenelemente, wie Buttons Eingabefe
   <strong>Abbildung 5: Beispiel Ablauf Ja/Nein-Auswahl</strong>
 </p>
 
-#### Text-Eingabefeld
+### Text-Eingabefeld
 
 Im Text-Eingabefeld kann ein beliebiger Text bestehend aus Buchstaben, Zahlen und Unterstrich eingegeben werden. Sonderzeichen und Leerzeichen sind nicht erlaubt. Durch klicken auf den Text wird ein Eingabegeld angezeigt, in den Text eingeben, bzw vorhandener Text gelöscht werden kann. Durch drücken der Enter-Taste oder des Buttons mit dem ✓-Symbols wird die Eingabe gespeichert. Durch drücken der Esc-Taste, des Button mit dem ✖-Symbols oder durch klicken ausserhalb des Eingabefeldes wird die Eingabe abgebrochen und der vorherige Wert wieder hergestellt.
 
@@ -79,7 +80,7 @@ Im Text-Eingabefeld kann ein beliebiger Text bestehend aus Buchstaben, Zahlen un
   <strong>Abbildung 6: Text-Eingabefeld</strong>
 </p>
 
-#### Dropdown-Eingabefeld
+### Dropdown-Eingabefeld
 
 Im Dropdown-Eingabefeld ist die Auswahl der Einträge bereits festgelegt. Durch klicken auf den Text wird das Menü und zwei Buttons eingeblendet. Aus dem Menü kann nun ein Eintrag ausgewählt werden. Mittels des ✓-Buttons wird die Auswahl übernommen und mittels des ✖-Buttons verworfen.
 
@@ -89,7 +90,7 @@ Im Dropdown-Eingabefeld ist die Auswahl der Einträge bereits festgelegt. Durch 
   <strong>Abbildung 7: Dropdown-Auswahl</strong>
 </p>
 
-#### Zahlenwert-Eingabefeld
+### Zahlenwert-Eingabefeld
 
 In das Zahlwert-Eingabefeld können ganze Zahlen oder Dezimalzahlen eingeben werden. Dies ist anhängig von dem jeweiligen Eingabefeld. Eventuell vorhanden Einheiten (z.B. MWh/a) werden nach der Eingabe automatisch hinzugefügt. Die Eingabe erfolgt analog zur Eingabe in ein Text-Eingabefeld.
 
@@ -109,7 +110,7 @@ Hinter dem Eingabefeld befinden sich zwei Buttons. Deren Funktion ist im folgend
 <strong>Tabelle 2: Beschreibung der Buttons des Zahlwert-Eingabefelds</strong>
 </center>
 
-#### Zeitreihen-Eingabefeld
+### Zeitreihen-Eingabefeld
 
 Im Zeitreihen-Eingabefeld können Zeitreihen eingeben und in einem Diagramm dargestellt werden.
 
@@ -126,6 +127,10 @@ Im rechten oberen Bereich des Diagramms befinden sich zwei Buttons. Ihre Funktio
 | <img src="img/timeseries_display_2D_aggregation_icon.png"> | Aggregation | Mit dem Aggregations-Button können verschiedene Aggregierungen ausgewählt werden. Dadurch wird das Diagramm angepasst. Dazu wird nach klicken des Icons ein Dropdown-Menü eingeblendet. <br><center><img src="img/timeseries_display_aggregation.png"><br><strong> Abbildung 9.1: Aggregation</strong></center><br> Über das Dropdown-Menü können die folgenden Aggregationen ausgewählt werden: <ul><li>keine Aggregation</li><li>Summe</li><li>Durchschnitt</li><li>Perzentil 10% | 50% | 90%</li><li>Perzentil 25% | 50% | 75%</li><li>Perzentil 20% | 70% | 90%</li></ul> |
 | <img src="img/timeseries_display_2D_save_icon.png">  | Speichern | Das Diagramm kann mittels dieses Buttons gespeichert werden. Dazu wird ein PNG-Bild heruntergeladen. |
 
+<center>
+  <strong>Tabelle 3: Beschreibung der Buttons des Diagramms</strong>
+</center>
+
 Hinter dem Diagramm des Zeitreihen-Eingabefelds sind weitere Buttons vorhanden. Im Folgenden ist ihre Funktion beschrieben.
 
 | Icon | Funktion | Beschreibung |
@@ -135,7 +140,11 @@ Hinter dem Diagramm des Zeitreihen-Eingabefelds sind weitere Buttons vorhanden. 
 | <img src="img/input_button_set_0.png"> | Datensatz auf 0 setzen | Setzt alle Werte der Zeitreihe auf 0. |
 | <img src="img/input_button_sensitivity.png"> | Sensitivität festlegen | Selbe Funktion wie bei Zahlenwert-Eingabefeld. |
 
-#### Pin-Button
+<center>
+  <strong>Tabelle 3: Beschreibung der Buttons des Zeitreihen-Diagramms</strong>
+</center>
+
+### Pin-Button
 
 Manchmal kann es hilfreich sein, eine Ansicht schnell wieder öffnen zu können, ohne sie erst im Seitenmenü zu suchen. Deshalb kann mit dem Pin-Button in der aktuelle Ansicht, diese Ansicht an das Seitenmenü angeheftet werden. Im Seitenmenü befindet sich ebenfalls ein solcher Pin-Button. Über diesen kann die angeheftete Ansicht direkt im Seitenmenü betrachtet und verändert werden.
 
@@ -145,7 +154,7 @@ Manchmal kann es hilfreich sein, eine Ansicht schnell wieder öffnen zu können,
   <strong>Abbildung 10: Pin-Button</strong>
 </p>
 
-#### Darstellung umschalten
+### Darstellung umschalten
 
 Wenn in einer Komponente mehrere Objekte vom selben Typ erstellt werden können, dann gibt es verschiedene Arten wie diese dargestellt werden können. Mittels eines Button kann zwischen diesen unterschiedlichen Darstellungen gewechselt werden.
 
@@ -180,3 +189,132 @@ Die doppelte Tab-Ansicht stellt alle Tabs zweimal nebeneinander dar. Sie ist hil
 </p>
 
 Die Tabellenansicht stellt alle Objekte in einer Tabelle dar. Sie eignet sich, wenn man wenige Objekte barbeiten und sie mit einander vergleichen möchte. Wenn man sehr viele Objekte erstellt, dann ist sie ungeeignet, da man nach links oder rechts scrollen muss, um alle Einträge zu sehen.
+
+## Jahr
+
+Da sich für verschiedene Länder einzelne Parameter unterscheiden können, kann an dieser Stelle ausgewählt werden, für welches Land die Optimierung berechnet werden soll. Zur Auswahl stehen Deutschland und Schweiz. Bei der Auswahl eines Landes, wird automatisch das andere Land abgewählt.
+## Prosumer
+
+Über die Auswahl Prosumer können verschiedene Kundengruppen erstellt und Einstellungen zu diesen gemacht werden. Dafür gibt es die folgenden Einstellungen.
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Benennt die Kundengruppe mit einem einzigartigen Bezeichner. |
+| Kundenzahl pro Kundengruppe | Legt fest, wieviele Kunden sich in der Kundengruppe befinden. |
+| Unternehmereigenschaft | ? |
+| Relatives Wachstum der Kundengruppe pro Jahr | Legt fest, um wieviel die Kundengruppe pro Jahr wächst. Als Werte können Zahlen von 0 bis 1 ausgewählt werden. |
+| Absolutes Wachstum der Kundengruppe pro Jahr (a0 - a19) | An dieser Stelle kann das absolute Wachstum der Kundengruppe für den nächsten 20 Jahre festgelegt werden. |
+
+<center>
+  <strong>Tabelle 3: Beschreibung der Einstellungen für Prosumer</strong>
+</center>
+
+## Komponenten
+
+Im Menüpunkt Komponenten könnnen in den Unterkategorien die in der Optimierung enthaltenen Technologien (Verbraucher-, Speicher-, Erzeugungs-, Übertragungs- und Leistungsmessungstechnologien) erstellt und bearbeitet werden. Dabei können verschiedene Energieträger (Strom, Wärme, Erdgas, Kälte, Chlor und Wasserstoff) ausgewählt werden.
+
+### Verbrauchertechnologien
+
+Für die verschiedenen Verbrauchertechnologien können verschiedene Lasten, Energiesystematiken, Hoheitsystematiken, Endkundentarife und Geschäftsfeltarife bestimmt werden.
+
+#### Strom-Verbrauchertechnologie
+
+An dieser Stelle können elektrische Lasten erstellt, bearbeitet oder gelöscht werden. Weiterhin können die Zuflüsse für die einzelnen elektrische Lasten eingestellt, sowie Hoheitssystematik bestimmt und Endkunden- und Geschäftsfeldtarife gesetzt werden.
+
+##### Elektrische Lasten
+
+Für die verschiedenen elektrischen Lasten werden hier unterschiedliche Reiter erstellt. In jedem dieser Reiter kann eine elektrische Last konfiguriert werden. Die folgenden Einstellungen sind dabei möglich.
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für die jeweilige Last. |
+| Verwendung im Modell | Legt fest, ob die elektrische Last im Modell berücksichtigt werden soll. |
+| Skalierung Stromlast | Gibt an, ob die elektrische Last auf die Anzahl der Mitglieder der ihr zugeordnetet Prosumergruppe skaliert werden soll. |
+| Elektrisches Lastprofil | Ein Datensatz für die Verteilung der elektrischen Last über einen Zeitraum. Hier können Zeitreihen für elektrische Lasten geladen werden. |
+| Mittlerer Stromverbrauch eines Kunden pro Jahr | Gibt den mittleren Jahresstromverbraucht eines Kunden in MWh/Jahr an. Das elektrische Lastprofil wird auf diesen Wert skaliert. |
+| Lastverschiebungskapazitäten Abwurf | Gibt an, wieviel Prozent der Last abgeworfen werden kann. |
+| Lastverschiebungskapazitäten Steigerung | Gibt an, um wieviel Prozent die Last gesteigert werden kann. |
+| Lastverschiebungsverzögerung | Gibt an, um wieviele Stunden eine Last verschoben werden kann. |
+| Beschränkung Eigenverbrauch | Gibt eine Obergrenze für den Verbrauch von eigenerzeugten Strom an. |
+| Optionale Beschränkung Eigenverbrauch | Gibt an, ob der Eigenverbrauch beschränkt werden soll. |
+
+<center>
+  <strong>Tabelle 3: Beschreibung der Einstellungen für elektrische Lasten</strong>
+</center>
+
+##### Energiesystematik
+
+<!-- TODO: Hinzufügen -->
+
+##### Hoheitssystematik
+
+<!-- TODO: Hinzufügen -->
+
+##### Endkundentarife
+
+<!-- TODO: Hinzufügen -->
+
+##### Geschäftsfeldtarife
+
+<!-- TODO: Hinzufügen -->
+
+### Systematik
+
+<!-- TODO: Hinzufügen -->
+
+### Märkte
+
+In diesem Bereich werden Marktpreise und Marktrestriktionen der Optimierung festgelegt. Unter Optimierungshoheit wird definiert, welcher Unternehmensbereich die Optimierungshoheit über einzelne Märkte innehat. Unter Kurswerte wird der Wechselkurs zwischen CHF und EUR angegeben.
+
+<!-- TODO: Tabelle übertragen -->
+
+### Politik
+
+Hier können die landesspezifischen Abgaben festlegt werden.
+
+| Einstellung | Beschreibung |
+|---|---|
+| Kantonale CO2 Abgabe | Hier kann die Kantonale CO2 Abgabe als Zeitreihe festlegt werden. (gilt nur für die Schweiz) |
+| Mehrwertsteuer | Legt die Mehrwertsteuer in Prozent fest. |
+| Förderabgabe | Legt die Förderabgabe in Prozent fest. |
+
+<center>
+  <strong>Tabelle 4: Beschreibung der Einstellungen für Politik</strong>
+</center>
+
+### Umwelt
+
+In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form von Zeitreihen für die Sonneneinstrahlung, die Außentemperatur und die Windgeschwindigkeit hinterlegt.
+
+#### Globalstrahlung
+
+| Einstellung | Beschreibung |
+|---|---|
+| Globalstrahlung | Hier kann die regionsbezogene Globalstrahlung als Zeitreihe festlegt werden. |
+
+<center>
+  <strong>Tabelle 5: Beschreibung der Einstellungen für Globalstrahlung</strong>
+</center>
+
+#### Außentemperatur
+
+| Einstellung | Beschreibung |
+|---|---|
+| Außentemperatur | Hier kann die regionsbezogene Außentemperatur als Zeitreihe festlegt werden. |
+| Messhöhe Außentemperatur | Legt die Höhe in Metern fest, in der die Außentemperatur gemessen wird. |
+
+<center>
+  <strong>Tabelle 6: Beschreibung der Einstellungen für Außentemperatur</strong>
+</center>
+
+#### Windgeschwindigkeit
+
+| Einstellung | Beschreibung |
+|---|---|
+| Windgeschwindigkeit | Hier kann die regionsbezogene Windgeschwindigkeit als Zeitreihe festlegt werden. |
+| Messhöhe Windgeschwindigkeit | Legt die Höhe in Metern fest, in der die Windgeschwindigkeit gemessen wird. |
+| Rauhigkeitslänge | Legt die Rauigkeitslänge in Metern fest, in der die mittlere Windgeschwindigkeit theoretisch den Wert Null erreicht. |
+<center>
+
+  <strong>Tabelle 7: Beschreibung der Einstellungen für Windgeschwindigkeit</strong>
+</center>
