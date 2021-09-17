@@ -262,13 +262,13 @@ Für die verschiedenen elektrischen Lasten werden hier unterschiedliche Reiter e
 
 <!-- TODO: Hinzufügen -->
 
-### Märkte
+## Märkte
 
 In diesem Bereich werden Marktpreise und Marktrestriktionen der Optimierung festgelegt. Unter Optimierungshoheit wird definiert, welcher Unternehmensbereich die Optimierungshoheit über einzelne Märkte innehat. Unter Kurswerte wird der Wechselkurs zwischen CHF und EUR angegeben.
 
 <!-- TODO: Tabelle übertragen -->
 
-### Politik
+## Politik
 
 Hier können die landesspezifischen Abgaben festlegt werden.
 
@@ -282,11 +282,11 @@ Hier können die landesspezifischen Abgaben festlegt werden.
   <strong>Tabelle 4: Beschreibung der Einstellungen für Politik</strong>
 </center>
 
-### Umwelt
+## Umwelt
 
 In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form von Zeitreihen für die Sonneneinstrahlung, die Außentemperatur und die Windgeschwindigkeit hinterlegt.
 
-#### Globalstrahlung
+### Globalstrahlung
 
 | Einstellung | Beschreibung |
 |---|---|
@@ -296,7 +296,7 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
   <strong>Tabelle 5: Beschreibung der Einstellungen für Globalstrahlung</strong>
 </center>
 
-#### Außentemperatur
+### Außentemperatur
 
 | Einstellung | Beschreibung |
 |---|---|
@@ -307,7 +307,7 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
   <strong>Tabelle 6: Beschreibung der Einstellungen für Außentemperatur</strong>
 </center>
 
-#### Windgeschwindigkeit
+### Windgeschwindigkeit
 
 | Einstellung | Beschreibung |
 |---|---|
