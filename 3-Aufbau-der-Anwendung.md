@@ -13,7 +13,7 @@ Das Auswahlmenü enthält die Punkte IRPopt, Stammdaten, Zeitreihenanzeige, GDX 
 Die IRPopt-Hauptansicht besteht aus einer Elementauswahl in einer Baumstruktur und einer Arbeitsfäche ?? <!-- TODO: Was ist das genau? -->
 Im folgenden sind die einzelnen Elemente der Hauptansicht genauer beschrieben.
 
-<!-- TODO: Besserer Screenshot mit Eingaben und Ergebnisse Reiter -->
+<!-- TODO: Besseren Screenshot mit Eingaben und Ergebnisse Reiter machen -->
 <p align="center">
   <img src="img/irpopt_main_view.png" width="80%" />
   <br>
@@ -124,7 +124,7 @@ Im rechten oberen Bereich des Diagramms befinden sich zwei Buttons. Ihre Funktio
 
 | Icon | Funktion | Beschreibung |
 |---|---|---|
-| <img src="img/timeseries_display_2D_aggregation_icon.png"> | Aggregation | Mit dem Aggregations-Button können verschiedene Aggregierungen ausgewählt werden. Dadurch wird das Diagramm angepasst. Dazu wird nach klicken des Icons ein Dropdown-Menü eingeblendet. <br><center><img src="img/timeseries_display_aggregation.png"><br><strong> Abbildung 9.1: Aggregation</strong></center><br> Über das Dropdown-Menü können die folgenden Aggregationen ausgewählt werden: <ul><li>keine Aggregation</li><li>Summe</li><li>Durchschnitt</li><li>Perzentil 10% | 50% | 90%</li><li>Perzentil 25% | 50% | 75%</li><li>Perzentil 20% | 70% | 90%</li></ul> |
+| <img src="img/timeseries_display_2D_aggregation_icon.png"> | Aggregation | Mit dem Aggregations-Button können verschiedene Aggregierungen ausgewählt werden. Dadurch wird das Diagramm angepasst. Dazu wird nach klicken des Icons ein Dropdown-Menü eingeblendet. <br><center><img src="img/timeseries_display_aggregation.png"><br><strong> Abbildung 9.1: Aggregation</strong></center><br> Über das Dropdown-Menü können die folgenden Aggregationen ausgewählt werden: <ul><li>keine Aggregation</li><li>Summe</li><li>Durchschnitt</li><li>Perzentil 10% ¦ 50% ¦ 90%</li><li>Perzentil 25% ¦ 50% ¦ 75%</li><li>Perzentil 20% ¦ 70% ¦ 90%</li></ul> |
 | <img src="img/timeseries_display_2D_save_icon.png">  | Speichern | Das Diagramm kann mittels dieses Buttons gespeichert werden. Dazu wird ein PNG-Bild heruntergeladen. |
 
 <center>
@@ -266,7 +266,267 @@ Für die verschiedenen elektrischen Lasten werden hier unterschiedliche Reiter e
 
 In diesem Bereich werden Marktpreise und Marktrestriktionen der Optimierung festgelegt. Unter Optimierungshoheit wird definiert, welcher Unternehmensbereich die Optimierungshoheit über einzelne Märkte innehat. Unter Kurswerte wird der Wechselkurs zwischen CHF und EUR angegeben.
 
-<!-- TODO: Tabelle übertragen -->
+### Optimierungshoheit
+
+Hier wird die Optimierungshoheit für die einzelnen Märkte bestimmt. Die Märkte können jeweils über einen Reiter ausgewählt werden.
+
+| Einstellung | Beschreibung |
+|---|---|
+| Verwendung im Modell | Legt fest, ob der ausgewählte Markt im Modell berücksichtigt werden soll. |
+| Optimierungshoheit Energiemärkte | Legt den Akteur fest, der die Optimierungshoheit über die Energiemärkte besitzen soll. Zur Auswahl stehen DES, NS, SMS, SS und TS. |
+
+<center>
+  <strong>Tabelle 4: Beschreibung der Einstellungen für den Optimierungshoheit</strong>
+</center>
+
+### Strommarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Strom | Legt den Marktpreis für Strom als Preiszeitreihe fest. |
+| Marktleistungspreis Strom | Legt den Marktleistungspreis für Strom in EUR/MW fest. |
+| Arbeitspreis SwissGrid | Legt den SwissGrid Arbeitspreis für Strom als Preiszeitreihe fest. |
+| Marktleistungsmessung Strom Leistungsuntergrenze | Gibt eine Leistungsgrenze in MW für die Leistungsmessung an. |
+| Marktpreis Strom in CHF | Legt fest, ob die Marktpreise für Strom in CHF angegeben werden. |
+| Marktpreis Strom in EUR | Legt fest, ob die Marktpreise für Strom in EUR angegeben wird. |
+
+<center>
+  <strong>Tabelle 5: Beschreibung der Einstellungen für den Strommarkt</strong>
+</center>
+
+### Gasmarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Erdgas | Legt den Marktpreis für Erdgas als Preiszeitreihe fest. |
+| Marktpreis Erdgas in CHF | Legt fest, ob die Marktpreise für Erdgas in CHF angegeben werden. |
+| Marktpreis Erdgas in EUR | Legt fest, ob die Marktpreise für Erdgas in EUR angegeben werwerdenden. |
+
+<center>
+  <strong>Tabelle 6: Beschreibung der Einstellungen für den Gasmarkt</strong>
+</center>
+
+### Wärmemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Einkaufspreis Wärme | Legt den Einkaufspreis für Wärme als Preiszeitreihe fest. |
+| Verkaufspreis Wärme | Legt den Verkaufspreis für Wärme als Preiszeitreihe fest. |
+| Marktpreis Wärme in CHF | Legt fest, ob die Marktpreise für Wärme in CHF angegeben werden. |
+| Marktpreis Wärme in EUR | Legt fest, ob die Marktpreise für Wärme in EUR angegeben werden. |
+
+<center>
+  <strong>Tabelle 7: Beschreibung der Einstellungen für den Wärmemarkt</strong>
+</center>
+
+### Reservemärkte
+
+#### Primär
+
+| Einstellung | Beschreibung |
+|---|---|
+| Entgelt negative Primärleistung | Legt das Entgelt für negative Primärleistung als Preiszeitreihe fest. |
+| Entgelt positive Primärregelleistung | Legt das Entgelt für positive Primärleistung als Preiszeitreihe fest. |
+| Blockgebotslänge positive Primärregelleistung | Legt die Länge des Blockgebots für positive Primärregelleistung in Stunden (h) fest. |
+| Blockgebotslänge negative Primärregelleistung | Legt die Länge des Blockgebots für negative Primärregelleistung in Stunden (h) fest. |
+| Mindesgebot positive Primärregelleistung | Legt einen Mindestwert in MW für ein Gebot am positiven Primärregelleitungsmarkt fest. |
+| Symmetriegebot positive und negative Primärregelleistung | Legt fest, ob für positive und negative Primärregelleistung das Symmetriegebot gilt |
+| Mindesgebot negative Primärregelleistung | Legt einen Mindestwert in MW für ein Gebot am negative Primärregelleitungsmarkt fest. |
+| Bedarf Vorhaltung positive Primärregelleistung | Legt den Bedarf an vorgehaltener positiver Primärregelleistung als Zeitreihe fest. |
+| Bedarf Vorhaltung negative Primärregelleistung | Legt den Bedarf an vorgehaltener negative Primärregelleistung als Zeitreihe fest. |
+| Entgelte für Primärregelenergie in CHF | Legt fest, ob die Entgelte für Primärregelenergie in CHF angegeben werden. |
+| Entgelte für Primärregelenergie in EUR | Legt fest, ob die Entgelte für Primärregelenergie in EUR angegeben werden. |
+
+<center>
+  <strong>Tabelle 8: Beschreibung der Einstellungen den primären Reservemarkt</strong>
+</center>
+
+#### Sekundär
+
+| Einstellung | Beschreibung |
+|---|---|
+| Entgelt negative Sekundärleistung | Legt das Entgelt für negative Sekundärleistung als Preiszeitreihe fest. |
+| Entgelt positive Sekundärregelleistung | Legt das Entgelt für positive Sekundärleistung als Preiszeitreihe fest. |
+| Blockgebotslänge positive Sekundärregelleistung | Legt die Länge des Blockgebots für positive Sekundärregelleistung in Stunden (h) fest. |
+| Blockgebotslänge negative Sekundärregelleistung | Legt die Länge des Blockgebots für negative Sekundärregelleistung in Stunden (h) fest. |
+| Mindesgebot positive Sekundärregelleistung | Legt einen Mindestwert in MW für ein Gebot am positiven Sekundärregelleitungsmarkt fest. |
+| Symmetriegebot positive und negative Sekundärregelleistung | Legt fest, ob für positive und negative Sekundärregelleistung das Symmetriegebot gilt |
+| Mindesgebot negative Sekundärregelleistung | Legt einen Mindestwert in MW für ein Gebot am negative Sekundärregelleitungsmarkt fest. |
+| Bedarf Vorhaltung positive Sekundärregelleistung | Legt den Bedarf an vorgehaltener positiver Sekundärregelleistung als Zeitreihe fest. |
+| Bedarf Vorhaltung negative Sekundärregelleistung | Legt den Bedarf an vorgehaltener negative Sekundärregelleistung als Zeitreihe fest. |
+| Entgelte für Sekundärregelenergie in CHF | Legt fest, ob die Entgelte für Sekundärregelenergie in CHF angegeben werden. |
+| Entgelte für Sekundärregelenergie in EUR | Legt fest, ob die Entgelte für Sekundärregelenergie in EUR angegeben werden. |
+
+<center>
+  <strong>Tabelle 9: Beschreibung der Einstellungen den sekundären Reservemarkt</strong>
+</center>
+
+#### Tertiär
+
+| Einstellung | Beschreibung |
+|---|---|
+| Entgelt negative Tertiärleistung | Legt das Entgelt für negative Tertiärleistung als Preiszeitreihe fest. |
+| Entgelt positive Tertiärregelleistung | Legt das Entgelt für positive Tertiärleistung als Preiszeitreihe fest. |
+| Blockgebotslänge positive Tertiärregelleistung | Legt die Länge des Blockgebots für positive Tertiärregelleistung in Stunden (h) fest. |
+| Blockgebotslänge negative Tertiärregelleistung | Legt die Länge des Blockgebots für negative Tertiärregelleistung in Stunden (h) fest. |
+| Mindesgebot positive Tertiärregelleistung | Legt einen Mindestwert in MW für ein Gebot am positiven Tertiärregelleitungsmarkt fest. |
+| Symmetriegebot positive und negative Tertiärregelleistung | Legt fest, ob für positive und negative Tertiärregelleistung das Symmetriegebot gilt |
+| Mindesgebot negative Tertiärregelleistung | Legt einen Mindestwert in MW für ein Gebot am negative Tertiärregelleitungsmarkt fest. |
+| Bedarf Vorhaltung positive Tertiärregelleistung | Legt den Bedarf an vorgehaltener positiver Tertiärregelleistung als Zeitreihe fest. |
+| Bedarf Vorhaltung negative Tertiärregelleistung | Legt den Bedarf an vorgehaltener negative Tertiärregelleistung als Zeitreihe fest. |
+| Entgelte für Tertiärregelenergie in CHF | Legt fest, ob die Entgelte für Tertiärregelenergie in CHF angegeben werden. |
+| Entgelte für Tertiärregelenergie in EUR | Legt fest, ob die Entgelte für Tertiärregelenergie in EUR angegeben werden. |
+
+<center>
+  <strong>Tabelle 10: Beschreibung der Einstellungen den tertiären Reservemarkt</strong>
+</center>
+
+### Flexibilitätsmarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Entgelt negative Flexibilitätsleistung | Legt das Entgelt für negative Flexibilitätsleistung in Form einer Preiszeitreihe fest. |
+| Entgelt positive Flexibilitätsleistung | Legt das Entgelt für positive Flexibilitätsleistung in Form einer Preiszeitreihe fest. |
+| Mindesgebot positiver Flexibilitätsmarkt | Legt einen Mindestwert für ein Gebot am positiven Flexibilitätsmarkt in Form einer Zeitreihe fest. |
+| Mindesgebot negativer Flexibilitätsmarkt | Legt einen Mindestwert für ein Gebot am negativen Flexibilitätsmarkt in Form einer Zeitreihe fest. |
+| Maximalgebot positiver Flexibilitätsmarkt | Legt einen Maximalwert für ein Gebot am positiver Flexibilitätsmarkt in Form einer Zeitreihe fest. |
+| Maximalgebot negativer Flexibilitätsmarkt | Legt einen Maximalwert für ein Gebot am negativen Flexibilitätsmarkt in Form einer Zeitreihe fest. |
+| Blockgebotslänge positive Flexibilitätsleistung | Gibt die Länge des Blockgebots für positive Flexibilitätsleistung in Stunden (h) an. |
+| Blockgebotslänge negative Flexibilitätsleistung | Gibt die Länge des Blockgebots für negative Flexibilitätsleistung in Stunden (h) an. |
+| Engelte für Flexibilitätregelenergie in CHF | Legt fest, ob die Entgelte für Flexibilitätregelenergie in CHF angegeben werden. |
+| Entgelte für Flexibilitätregelenergie in EUR | Legt fest, ob die Entgelte für Flexibilitätregelenergie in EUR angegeben werden. |
+
+<center>
+  <strong></strong>Tabelle 11: Beschreibung der Einstellungen den Flexibilitätsmarkt</strong>
+</center>
+
+### Sonstige
+
+#### Ölmarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Öl | Legt den Marktpreis für Öl als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Öl in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Öl in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 12: Beschreibung der Einstellungen den Ölmarkt</strong>
+</center>
+
+#### Abfallmarkt
+
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktgutschrift Abfall | Legt die Marktgutschrift für Abfall als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Abfall in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Abfall in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 13: Beschreibung der Einstellungen den Abfallmarkt</strong>
+</center>
+
+#### Biomassemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Biomasse (fest) | Legt den Marktpreis für feste Biomasse als Preiszeitreihe fest. |
+| Marktpreis Biomasse (flüssig) | Legt den Marktpreis für flüssige Biomasse als Preiszeitreihe fest. |
+| Marktpreis Biomasse (gasförmig) | Legt den Marktpreis für gasförmige Biomasse als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Biomasse in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Biomasse in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 14: Beschreibung der Einstellungen den Biomassemarkt</strong>
+</center>
+
+#### Braunkohlemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Braunkohle | Legt die Marktpreis für Braunkohle als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Braunkohle in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Braunkohle in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 15: Beschreibung der Einstellungen den Braunkohlemarkt</strong>
+</center>
+
+#### Steinkohlemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Steinkohle | Legt die Marktpreis für Steinkohle als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Steinkohle in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Steinkohle in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 16: Beschreibung der Einstellungen den Steinkohlemarkt</strong>
+</center>
+
+#### Kältemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Kälte | Legt die Marktpreis für Kälte als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Kälte in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Kälte in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 17: Beschreibung der Einstellungen den Kältemarkt</strong>
+</center>
+
+#### Wasserstoffmarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Wasserstoff | Legt die Marktpreis für Wasserstoff als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für Wasserstoff in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für Wasserstoff in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 18: Beschreibung der Einstellungen den Wasserstoffmarkt</strong>
+</center>
+
+#### Chemischer-Stoffmarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis Chemischer-Stoff | Legt die Marktpreis für den chemischen Stoff als Preiszeitreihe fest. |
+| Marktpreis in CHF | Legt fest, ob der Marktpreis für den chemischen Stoff in CHF angegeben wird. |
+| Marktpreis in EUR | Legt fest, ob der Marktpreis für den chemischen Stoff in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 19: Beschreibung der Einstellungen den Chemischer-Stoffmarkt</strong>
+</center>
+
+### Zertifikatemarkt
+
+| Einstellung | Beschreibung |
+|---|---|
+| Marktpreis CO2 | Gibt den Marktpreis für CO2-Zertifikate in Form einer Preiszeitreihe an. |
+| Marktpreis CO2 in CHF | Legt fest, ob der Marktpreis für CO2-Zertifikate in CHF angegeben wird. |
+| Marktpreis CO2 in EUR | Legt fest, ob der Marktpreis für CO2-Zertifikate in EUR angegeben wird. |
+| Grün-Zertifikatepreis | Gibt den Marktpreis für Grün-Zertifikate in Form einer Preiszeitreihe an. |
+| Marktpreis CO2 in CHF | Legt fest, ob der Marktpreis für Grün-Zertifikate in CHF angegeben wird. |
+| Marktpreis CO2 in EUR | Legt fest, ob der Marktpreis für Grün-Zertifikate in EUR angegeben wird. |
+
+<center>
+  <strong></strong>Tabelle 20: Beschreibung der Einstellungen den Zertifikatemarkt</strong>
+</center>
+
+### Kurswerte
+
+| Einstellung | Beschreibung |
+|---|---|
+| Kalkulationszins | Legt den Kalkulationszins des Unternehmens in Prozent fest. |
+| Wechselkurs EUR in CHF | Legt den Wechselkurs von EUR in CHF fest. |
+| CO2 Emissionsfaktor Strom | Gibt den CO2-Emissionsfaktor für den Strommix in CO2/MWh  an. |
+
+<center>
+  <strong></strong>Tabelle 21: Beschreibung der Einstellungen den Kurswerte</strong>
+</center>
 
 ## Politik
 
@@ -279,7 +539,7 @@ Hier können die landesspezifischen Abgaben festlegt werden.
 | Förderabgabe | Legt die Förderabgabe in Prozent fest. |
 
 <center>
-  <strong>Tabelle 4: Beschreibung der Einstellungen für Politik</strong>
+  <strong>Tabelle 22: Beschreibung der Einstellungen für Politik</strong>
 </center>
 
 ## Umwelt
@@ -293,7 +553,7 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
 | Globalstrahlung | Hier kann die regionsbezogene Globalstrahlung als Zeitreihe festlegt werden. |
 
 <center>
-  <strong>Tabelle 5: Beschreibung der Einstellungen für Globalstrahlung</strong>
+  <strong>Tabelle 23: Beschreibung der Einstellungen für Globalstrahlung</strong>
 </center>
 
 ### Außentemperatur
@@ -304,7 +564,7 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
 | Messhöhe Außentemperatur | Legt die Höhe in Metern fest, in der die Außentemperatur gemessen wird. |
 
 <center>
-  <strong>Tabelle 6: Beschreibung der Einstellungen für Außentemperatur</strong>
+  <strong>Tabelle 24: Beschreibung der Einstellungen für Außentemperatur</strong>
 </center>
 
 ### Windgeschwindigkeit
@@ -316,5 +576,5 @@ In diesem Bereich werden die für die Optimierung relevanten Klimadaten in Form 
 | Rauhigkeitslänge | Legt die Rauigkeitslänge in Metern fest, in der die mittlere Windgeschwindigkeit theoretisch den Wert Null erreicht. |
 <center>
 
-  <strong>Tabelle 7: Beschreibung der Einstellungen für Windgeschwindigkeit</strong>
+  <strong>Tabelle 25: Beschreibung der Einstellungen für Windgeschwindigkeit</strong>
 </center>
