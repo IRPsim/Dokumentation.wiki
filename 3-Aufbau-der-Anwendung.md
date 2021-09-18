@@ -258,15 +258,135 @@ Für die verschiedenen elektrischen Lasten werden hier unterschiedliche Reiter e
 
 <!-- TODO: Hinzufügen -->
 
-### Systematik
+## Systematik
 
 <!-- TODO: Hinzufügen -->
 
-#### Zufluss
+### Zufluss
 
-<!-- TODO: Hinzufügen -->
+An dieser Stelle können die Zuflüsse einer Komponente bestimmt werden.
 
-#### Abfluss
+#### Strom-Verbrauchertechnologie
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für die aktuell ausgewählte Strom-Verbrauchertechnologie. |
+| Verwendung im Modell | Legt fest, ob die aktuell ausgewählte Strom-Verbrauchertechnologie im Modell berücksichtigt werden soll. |
+| Energieverbindung von Stromspeicher zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Stromspeichern zur aktuell ausgewählten Strom-Verbrauchertechnologie fest. |
+| Energieverbindung von PV-Anlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen PV-Anlagen zur aktuell ausgewählten Strom-Verbrauchertechnologie fest. |
+| Energieverbindung von Kraft-Wärme-Kopplungsanlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kraft-Wärme-Kopplungsanlagen zur aktuell ausgewählten Strom-Verbrauchertechnologie fest. |
+| Energieverbindung von Stromnetz zu Prosumstorer | Legt eine Energieverbindungen von Stromnetz zur aktuell ausgewählten Strom-Verbrauchertechnologie fest. |
+
+<center>
+  <strong>Tabelle 4: Einstellungen für Zuflüsse zu Strom-Verbrauchertechnologien</strong>
+</center>
+
+#### Wärme-Verbrauchertechnologien
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für die aktuell ausgewählte Wärme-Verbrauchertechnologie. |
+| Verwendung im Modell | Legt fest, ob die aktuell ausgewählte Wärme-Verbrauchertechnologie im Modell berücksichtigt werden soll. |
+| Energieverbindung von Durchlauferhitzer zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Durchlauferhitzer zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Heizkessel zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Heizkesseln zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Wärmepumpe zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Wärmepumpen zu Prosumstorer zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Solarthermie-Anlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Solarthermie-Anlagen zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Kraft-Wärme-Kopplungsanlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kraft-Wärme-Kopplungsanlagen zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Wärmespeicher zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Wärmespeichern zur aktuell ausgewählten Wärme-Verbrauchertechnologie fest. |
+| Energieverbindung von Fernwärmenetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Fernwärmenetz zur aktuell ausgewählten Wärme-Verbrauchertechnologie existiert. |
+
+<center>
+  <strong>Tabelle 5: Einstellungen für Zuflüsse zu Wärme-Verbrauchertechnologien</strong>
+</center>
+
+#### Erdgas-Verbrauchertechnologien
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für die aktuell ausgewählte Erdgas-Verbrauchertechnologie. |
+| Verwendung im Modell | Legt fest, ob die aktuell ausgewählte Erdgas-Verbrauchertechnologie im Modell berücksichtigt werden soll. |
+| Energieverbindung von Gasmarkt zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Gasmarkt zur aktuell ausgewählten Erdgas-Verbrauchertechnologie existiert. |
+| Energieverbindung von Gasnetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Gasnetz zur aktuell ausgewählten Erdgas-Verbrauchertechnologie existiert. |
+
+<center>
+  <strong>Tabelle 6: Einstellungen für Zuflüsse zu Erdgas-Verbrauchertechnologien</strong>
+</center>
+
+#### Kälte-Verbrauchertechnologie
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für die aktuell ausgewählte Kälte-Verbrauchertechnologie. |
+| Verwendung im Modell | Legt fest, ob die aktuell ausgewählte Kälte-Verbrauchertechnologie im Modell berücksichtigt werden soll. |
+| Energieverbindung von Kältenetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Kältenetz zur aktuell ausgewählten Kälte-Verbrauchertechnologie existiert. |
+| Energieverbindung von Kompressionskältemaschine zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kompressionskältemaschinen zur aktuell ausgewählten Kälte-Verbrauchertechnologie fest. |
+| Energieverbindung von Kältespeicher zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kältespeichern zur aktuell ausgewählten Kälte-Verbrauchertechnologie fest. |
+| Energieverbindung von Absorptionskältemaschine zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Absorptionskältemaschinen zur aktuell ausgewählten Kälte-Verbrauchertechnologie fest. |
+
+<center>
+  <strong>Tabelle 7: Einstellungen für Zuflüsse zu Kälte-Verbrauchertechnologien</strong>
+</center>
+
+#### Stromspeicher
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für den aktuell ausgewählten Stromspeicher. |
+| Verwendung im Modell | Legt fest, ob der aktuell ausgewählte Stromspeicher im Modell berücksichtigt werden soll. |
+| Energieverbindung von Stromspeicher zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen anderen Stromspeichern zum aktuell ausgewählten Stromspeicher fest. |
+| Energieverbindung von PV-Anlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen PV-Anlage zum aktuell ausgewählten Stromspeicher fest. |
+| Energieverbindung von Kraft-Wärme-Kopplungsanlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kraft-Wärme-Kopplungsanlagen zum aktuell ausgewählten Stromspeicher fest. |
+| Energieverbindung von Stromnetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Stromnetz zum aktuell ausgewählten Stromspeicher existiert. |
+
+<center>
+  <strong>Tabelle 8: Einstellungen für Zuflüsse zu Stromspeichern</strong>
+</center>
+
+#### Wärmespeicher
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für den aktuell ausgewählten Wärmespeicher. |
+| Verwendung im Modell | Legt fest, ob der aktuell ausgewählte Wärmespeicher im Modell berücksichtigt werden soll. |
+| Energieverbindung von Durchlauferhitzer zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Durchlauferhitzern zum aktuell ausgewählten Wärmespeicher fest. |
+| Energieverbindung von Heizkessel zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Heizkesseln zum aktuell ausgewählten Wärmespeicher fest. |
+| Energieverbindung von Wärmepumpe zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Wärmepumpen zum aktuell ausgewählten Wärmespeicher fest. |
+| Energieverbindung von Solarthermie-Anlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Solarthermie-Anlagen zum aktuell ausgewählten Wärmespeicher fest. |
+| Energieverbindung von Kraft-Wärme-Kopplungsanlage zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kraft-Wärme-Kopplungsanlagen zum aktuell ausgewählten Wärmespeicher fest. |
+| Energieverbindung von Fernwärmenetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Fernwärmenetz zum aktuell ausgewählten Wärmespeicher existiert. |
+
+<center>
+  <strong>Tabelle 9: Einstellungen für Zuflüsse zu Wärmespeichern</strong>
+</center>
+
+#### Kältespeicher
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für den aktuell ausgewählten Kältespeicher. |
+| Verwendung im Modell | Legt fest, ob der aktuell ausgewählte Kältespeicher im Modell berücksichtigt werden soll. |
+| Energieverbindung von Kompressionskältemaschine zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kompressionskältemaschinen zum aktuell ausgewählten Kältespeicher fest. |
+| Energieverbindung von Absorptionskältemaschine zu Prosumstorer | Legt eine oder mehrere Energieverbindungen von verschiedenen Kompressionskältemaschinen zum aktuell ausgewählten Kältespeicher fest. |
+
+<center>
+  <strong>Tabelle 10: Einstellungen für Zuflüsse zu Kältespeichern</strong>
+</center>
+
+#### Heizkessel
+
+| Einstellung | Beschreibung |
+|---|---|
+| Bezeichner | Ein eindeutiges Label für den aktuell ausgewählten Heizkessel. |
+| Verwendung im Modell | Legt fest, ob der aktuell ausgewählte Heizkessel im Modell berücksichtigt werden soll. |
+| Energieverbindung von Erdgasnetz zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Erdgasnetz zum aktuell ausgewählten Heizkessel existiert. |
+| Energieverbindung von Ölmarkt zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Ölmarkt zum aktuell ausgewählten Heizkessel existiert. |
+| Energieverbindung von Gasmarkt zu Prosumstorer | Legt fest, ob eine Energieverbindungen vom Gasmarkt zum aktuell ausgewählten Heizkessel existiert. |
+
+<center>
+  <strong>Tabelle 10: Einstellungen für Zuflüsse zu Heizkesseln</strong>
+</center>
+
+### Abfluss
 
 <!-- TODO: Hinzufügen -->
 
