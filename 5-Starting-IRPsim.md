@@ -28,7 +28,7 @@ cd backend/gams-native/ && mvn clean install && cd ..
 3. Build And Start Backend
 ```
 cd backend && mvn clean package -DskipTests -pl backend-server -am
-cd backend-server/target/backend-production && source startEnvironmenManually.sh && ./startup.sh
+cd backend-server/target/backend-production && source startEnvironmentManually.sh && ./startup.sh
 ```
 
 4. Build And Start ui-client (Development Environment)
