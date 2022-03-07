@@ -19,12 +19,12 @@ Please make sure $LD_GAMS_PATH is a valid GAMS installation. For this step, the 
 
 ```
 # Prepare GAMS jar
-cp $GAMSDIR/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-gams/lib-repository/com/gams/gamsjavaapi/24.7.1/gamsjavaapi-24.7.1.jar
-cp $GAMSDIR/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-server/lib-repository/com/gams/gamsjavaapi/24.7.1/gamsjavaapi-24.7.1.jar
+cp $LD_GAMS_PATH/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-gams/lib-repository/com/gams/gamsjavaapi/24.7.1/gamsjavaapi-24.7.1.jar
+cp $LD_GAMS_PATH/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-server/lib-repository/com/gams/gamsjavaapi/24.7.1/gamsjavaapi-24.7.1.jar
 
 # Prepare GAMS native
 mkdir -p backend/gams-native/src/main/resources/
-cp $GAMSDIR/apifiles/Java/api/*.so backend/gams-native/src/main/resources/
+cp $LD_GAMS_PATH/apifiles/Java/api/*.so backend/gams-native/src/main/resources/
 cd backend/gams-native/ && mvn clean install && cd ..
 ```
 
