@@ -31,7 +31,7 @@ cd backend && mvn clean package -DskipTests -pl backend-server -am
 cd backend-server/target/backend-production && source startEnvironmenManually.sh && ./startup.sh
 ```
 
-4. Build And Start ui-client
+4. Build And Start ui-client (Development Environment)
 ```
 cd ui-common && npm install && gulp default && cd ..
 cd ui-client && npm install && bower install && npm run dev
