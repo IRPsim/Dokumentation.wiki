@@ -14,6 +14,9 @@ git clone git@github.com:IRPsim/IRPact.git
 ```
 
 2. Provide GAMS 
+
+Please make sure $LD_GAMS_PATH is a valid GAMS installation. For this step, the license is not required (since we are not executing GAMS).
+
 ```
 # Prepare GAMS jar
 cp $GAMSDIR/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-gams/lib-repository/com/gams/gamsjavaapi/24.7.1/gamsjavaapi-24.7.1.jar
@@ -26,6 +29,9 @@ cd backend/gams-native/ && mvn clean install && cd ..
 ```
 
 3. Build And Start Backend
+
+Please make sure $LD_GAMS_PATH is a valid GAMS installation with a usable license, otherwise, all GAMS runs will fail.
+
 ```
 cd backend && mvn clean package -DskipTests -pl backend-server,backend-gams -am
 cd backend-server/target/backend-production && source startEnvironmentManually.sh && ./startup.sh
