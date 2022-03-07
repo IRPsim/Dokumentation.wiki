@@ -25,7 +25,7 @@ cp $LD_GAMS_PATH/apifiles/Java/api/GAMSJavaAPI.jar backend/backend-server/lib-re
 # Prepare GAMS native
 mkdir -p backend/gams-native/src/main/resources/
 cp $LD_GAMS_PATH/apifiles/Java/api/*.so backend/gams-native/src/main/resources/
-cd backend/gams-native/ && mvn clean install && cd ..
+cd backend/gams-native/ && mvn clean install && cd ../..
 ```
 
 3. Build And Start Backend
